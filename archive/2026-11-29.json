@@ -1,0 +1,56 @@
+{
+  "title": "Samsung Camera App Gets AI Mode and Photo Angle Editing",
+  "description": "Samsung is adding AI features to its camera app, including a mode that can change photo angles after capture. Source: Engadget and The Verge",
+  "keywords": [
+    "Samsung",
+    "camera app",
+    "AI mode",
+    "photo editing"
+  ],
+  "tags": [
+    "Samsung",
+    "AI camera",
+    "photo editing",
+    "tech news",
+    "mobile photography",
+    "Android",
+    "Galaxy",
+    "software update"
+  ],
+  "narration": "Samsung is reportedly giving its camera app a new AI mode that could change how you edit photos. According to Engadget, the company is building artificial intelligence directly into the native camera experience. The Verge adds that Samsung is testing a feature that lets you change the angle of photos you have already taken. The update brings an AI mode, post capture angle adjustment, and a Siri style voice assistant called Visi. Subscribe for more tech updates in under a minute.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Samsung Camera Adds AI Mode",
+      "accent": "AI",
+      "voice": "Samsung is reportedly giving its camera app a new AI mode that could change how you edit photos."
+    },
+    {
+      "type": "statement",
+      "headline": "Engadget reports AI camera features coming",
+      "accent": "Engadget",
+      "voice": "According to Engadget, the company is building artificial intelligence directly into the native camera experience."
+    },
+    {
+      "type": "statement",
+      "headline": "The Verge reveals angle change feature",
+      "accent": "Verge",
+      "voice": "The Verge adds that Samsung is testing a feature that lets you change the angle of photos you have already taken."
+    },
+    {
+      "type": "cards",
+      "heading": "New Samsung Camera Tools",
+      "items": [
+        "AI mode coming to camera app",
+        "Change photo angle after capture",
+        "Siri style voice assistant in development"
+      ],
+      "voice": "The update brings an AI mode, post capture angle adjustment, and a Siri style voice assistant called Visi."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more tech updates in under a minute."
+    }
+  ]
+}
