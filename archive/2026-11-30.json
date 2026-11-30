@@ -1,0 +1,58 @@
+{
+  "title": "Apple Cyber Monday Deals: Record Low Prices",
+  "description": "Apple Cyber Monday deals feature record low prices on AirPods and Macs. Source: MacRumors This is a short news summary.",
+  "keywords": [
+    "apple",
+    "cyber monday",
+    "deals",
+    "airpods",
+    "macs"
+  ],
+  "tags": [
+    "apple",
+    "cyber monday",
+    "deals",
+    "airpods",
+    "macs",
+    "tech",
+    "sales",
+    "macrumors"
+  ],
+  "narration": "Apple Cyber Monday deals live now. Record low prices on AirPods and Macs are featured. Cheapest-ever AirPods prices are available. Nintendo deals are on sale during Cyber Monday. Prices are at record lows for all shoppers. MacRumors and NYMag report deals. More Apple products join the Cyber Monday sale. Best Cyber Monday tech deals are featured. Shoppers can find AirPods Macs and Nintendo items on sale. Apple Cyber Monday event has multiple product discounts. Nintendo tech deals are part of the best offers daily. MacRumors and NYMag cover deals. AirPods Macs Nintendo are on sale. Tech deals are featured for shoppers. Subscribe for more tech news today.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Apple Cyber Monday Deals",
+      "accent": "Apple",
+      "voice": "Apple Cyber Monday deals live now."
+    },
+    {
+      "type": "statement",
+      "headline": "Record Low Prices on AirPods",
+      "accent": "Record",
+      "voice": "Record low prices on AirPods and Macs are featured. Cheapest-ever AirPods prices are available. Nintendo deals are on sale during Cyber Monday. Prices are at record lows for all shoppers. MacRumors and NYMag report deals."
+    },
+    {
+      "type": "statement",
+      "headline": "More Apple Products Join Cyber Monday",
+      "accent": "More",
+      "voice": "More Apple products join the Cyber Monday sale. Best Cyber Monday tech deals are featured. Shoppers can find AirPods Macs and Nintendo items on sale. Apple Cyber Monday event has multiple product discounts. Nintendo tech deals are part of the best offers daily. MacRumors and NYMag cover deals."
+    },
+    {
+      "type": "cards",
+      "heading": "Apple Deals Today",
+      "accent": "Apple",
+      "items": [
+        "AirPods record low prices",
+        "Macs on sale now",
+        "Nintendo deals on sale"
+      ],
+      "voice": "AirPods Macs Nintendo are on sale. Tech deals are featured for shoppers."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more tech news today."
+    }
+  ]
+}
