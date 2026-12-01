@@ -1,0 +1,75 @@
+{
+  "title": "Google Search Personal Knowledge Agent Plan",
+  "description": "Google plans to transform Search into a personal knowledge agent, sending shares higher. Source: Yahoo Finance and Business Insider Short tech news summary.",
+  "keywords": [
+    "Google",
+    "Search",
+    "AI",
+    "stock",
+    "personal knowledge agent"
+  ],
+  "tags": [
+    "Google",
+    "Search",
+    "AI",
+    "tech news",
+    "stock market",
+    "Yahoo Finance",
+    "Business Insider",
+    "technology"
+  ],
+  "narration": "Google wants Search to become your personal knowledge agent. Google shares jumped after the announcement was made public. The company plans to turn Search into a personal knowledge agent. Business Insider reports the new system would handle complex research tasks automatically. The new agent would go beyond simple queries to deliver deep researched answers. Users could ask multi-step questions and get complete research results instantly. This marks a fundamental shift in how Google Search works for everyone. The move signals Google's biggest Search change in years according to reports. Google's plan shows a clear move toward agent-based search experiences soon. Subscribe for daily tech updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Google Search Gets AI Upgrade",
+      "accent": "Upgrade",
+      "voice": "Google wants Search to become your personal knowledge agent."
+    },
+    {
+      "type": "cards",
+      "heading": "What We Know",
+      "items": [
+        "Stock jumps on agent announcement",
+        "Search to become knowledge agent",
+        "Business Insider reveals details"
+      ],
+      "voice": "Google shares jumped after the announcement was made public. The company plans to turn Search into a personal knowledge agent. Business Insider reports the new system would handle complex research tasks automatically."
+    },
+    {
+      "type": "statement",
+      "headline": "The new agent would go beyond simple queries.",
+      "accent": "beyond",
+      "voice": "The new agent would go beyond simple queries to deliver deep researched answers."
+    },
+    {
+      "type": "statement",
+      "headline": "Users could ask multi-step questions for results.",
+      "accent": "multi-step",
+      "voice": "Users could ask multi-step questions and get complete research results instantly."
+    },
+    {
+      "type": "statement",
+      "headline": "This marks a fundamental shift for Search.",
+      "accent": "fundamental",
+      "voice": "This marks a fundamental shift in how Google Search works for everyone."
+    },
+    {
+      "type": "statement",
+      "headline": "The move signals Google's biggest Search change.",
+      "accent": "biggest",
+      "voice": "The move signals Google's biggest Search change in years according to reports."
+    },
+    {
+      "type": "statement",
+      "headline": "Google's plan shows a move toward agents.",
+      "accent": "agents",
+      "voice": "Google's plan shows a clear move toward agent-based search experiences soon."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for daily tech updates."
+    }
+  ]
+}
