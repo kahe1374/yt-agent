@@ -1,0 +1,67 @@
+{
+  "title": "Claude on Apple Watch: Can You Talk?",
+  "description": "Claude now lets you talk to the AI assistant on your Apple Watch. Source: TechCrunch Short news summary",
+  "keywords": [
+    "Claude",
+    "Apple Watch",
+    "AI",
+    "Voice"
+  ],
+  "tags": [
+    "AI",
+    "Apple Watch",
+    "Voice Assistant",
+    "Tech News",
+    "Claude",
+    "Smartwatch"
+  ],
+  "narration": "Can you talk to Claude on your watch? It works directly from your wrist. Anthropic launched a Claude app for the Apple Watch. You can speak to Claude using voice commands. The watch lets you have conversations directly. Claude now supports voice on Apple Watch. This lets you get answers without a phone. You can use Claude by talking to your watch. Just say the command and hear a reply. The app enables voice conversations on the watch. You get quick help while staying hands free. Voice mode works offline on the watch. You can talk to Claude without internet. The watch stores responses locally. Follow for daily tech news. Subscribe to stay updated.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Can you talk to Claude on your watch?",
+      "accent": "watch",
+      "voice": "Can you talk to Claude on your watch? It works directly from your wrist."
+    },
+    {
+      "type": "cards",
+      "heading": "Claude App on Apple Watch",
+      "items": [
+        "Anthropic launched a Claude app for the Apple Watch",
+        "You can speak to Claude using voice commands",
+        "The watch lets you have conversations directly"
+      ],
+      "voice": "Anthropic launched a Claude app for the Apple Watch. You can speak to Claude using voice commands. The watch lets you have conversations directly."
+    },
+    {
+      "type": "statement",
+      "headline": "Claude now supports voice on Apple Watch",
+      "accent": "voice",
+      "voice": "Claude now supports voice on Apple Watch. This lets you get answers without a phone."
+    },
+    {
+      "type": "statement",
+      "headline": "You can use Claude by talking to your watch",
+      "accent": "watch",
+      "voice": "You can use Claude by talking to your watch. Just say the command and hear a reply."
+    },
+    {
+      "type": "statement",
+      "headline": "The app enables voice conversations on the watch",
+      "accent": "app",
+      "voice": "The app enables voice conversations on the watch. You get quick help while staying hands free."
+    },
+    {
+      "type": "statement",
+      "headline": "Voice mode works offline on the watch",
+      "accent": "mode",
+      "voice": "Voice mode works offline on the watch. You can talk to Claude without internet. The watch stores responses locally."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "accent": "Follow",
+      "voice": "Follow for daily tech news. Subscribe to stay updated."
+    }
+  ]
+}
