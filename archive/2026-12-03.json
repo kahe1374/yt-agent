@@ -1,0 +1,75 @@
+{
+  "title": "Apple iPhone App of the Year Shuns AI",
+  "description": "Apple reveals the winners of the 2026 App Store Awards, and the iPhone App of the Year is a playful camera app that shuns AI. Source: TechCrunch This is a short news summary.",
+  "keywords": [
+    "iPhone App of the Year",
+    "App Store Awards",
+    "Apple",
+    "camera app",
+    "AI"
+  ],
+  "tags": [
+    "Apple",
+    "iPhone",
+    "App Store Awards",
+    "iPhone App of the Year",
+    "TechCrunch",
+    "camera app",
+    "AI",
+    "2026"
+  ],
+  "narration": "Apple's iPhone App of the Year shuns AI. It is a playful camera app that shuns AI. Apple reveals winners of the App Store Awards. iPhone App of the Year is playful camera app. Apple reveals winners of the 2026 App Store Awards. Apple reveals 17 must-download apps of 2026. Apple's 17 must-download apps. This is according to TechCrunch. Apple reveals its 17 must-download apps of 2026. This is according to TechCrunch. The iPhone App of the Year shuns AI. This is according to TechCrunch. Apple reveals winners of the 2026 App Store Awards. Please subscribe for daily tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "iPhone App Shuns AI",
+      "accent": "AI",
+      "voice": "Apple's iPhone App of the Year shuns AI. It is a playful camera app that shuns AI."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple reveals winners of the App Store Awards",
+      "accent": "reveals",
+      "voice": "Apple reveals winners of the App Store Awards."
+    },
+    {
+      "type": "cards",
+      "heading": "Key Facts",
+      "items": [
+        "iPhone App of the Year is playful camera app",
+        "Apple reveals winners of the 2026 App Store Awards",
+        "Apple reveals 17 must-download apps of 2026"
+      ],
+      "voice": "iPhone App of the Year is playful camera app. Apple reveals winners of the 2026 App Store Awards. Apple reveals 17 must-download apps of 2026."
+    },
+    {
+      "type": "stat",
+      "value": "17",
+      "label": "Apple's 17 must-download apps",
+      "voice": "Apple's 17 must-download apps. This is according to TechCrunch."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple reveals its 17 must-download apps of 2026",
+      "accent": "reveals",
+      "voice": "Apple reveals its 17 must-download apps of 2026. This is according to TechCrunch."
+    },
+    {
+      "type": "statement",
+      "headline": "The iPhone App of the Year shuns AI",
+      "accent": "shuns",
+      "voice": "The iPhone App of the Year shuns AI. This is according to TechCrunch."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple reveals winners of the 2026 App Store Awards",
+      "accent": "reveals",
+      "voice": "Apple reveals winners of the 2026 App Store Awards."
+    },
+    {
+      "type": "cta",
+      "headline": "Please subscribe for daily tech news",
+      "voice": "Please subscribe for daily tech news."
+    }
+  ]
+}
