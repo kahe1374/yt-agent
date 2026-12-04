@@ -1,0 +1,61 @@
+{
+  "title": "iPhone 18 Three New Upgrades Coming Soon",
+  "description": "Three new upgrades are coming soon according to 9to5Mac. Source: 9to5Mac This is a short news summary.",
+  "keywords": [
+    "iPhone 18",
+    "upgrades",
+    "9to5Mac",
+    "Smartphone"
+  ],
+  "tags": [
+    "iPhone 18",
+    "iPhone",
+    "upgrades",
+    "9to5Mac",
+    "Apple",
+    "Leaks",
+    "Release Date",
+    "Smartphone"
+  ],
+  "narration": "According to 9to5Mac, three new upgrades are coming soon. iPhone 18 has three new upgrades coming soon. Three new iPhones will launch early next year. Three new iPhones will launch early next year. The source is 9to5Mac. iPhone 18 has three new upgrades coming soon. Three new iPhones will launch early next year. The source is 9to5Mac. Three new upgrades are coming soon. Three new iPhones will launch early next year. The source of this report is 9to5Mac. This report comes from 9to5Mac. The headline says three new upgrades are coming soon. Please subscribe for daily tech news and see more updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Three New Upgrades Coming",
+      "accent": "Upgrades",
+      "voice": "According to 9to5Mac, three new upgrades are coming soon. iPhone 18 has three new upgrades coming soon. Three new iPhones will launch early next year."
+    },
+    {
+      "type": "statement",
+      "headline": "Three new iPhones will launch early next year.",
+      "accent": "year",
+      "voice": "Three new iPhones will launch early next year. The source is 9to5Mac."
+    },
+    {
+      "type": "cards",
+      "heading": "Three New Upgrades",
+      "items": [
+        "iPhone 18 has three new upgrades coming soon",
+        "Three new iPhones will launch early next year",
+        "The source is 9to5Mac"
+      ],
+      "voice": "iPhone 18 has three new upgrades coming soon. Three new iPhones will launch early next year. The source is 9to5Mac."
+    },
+    {
+      "type": "statement",
+      "headline": "new upgrades coming soon",
+      "voice": "Three new upgrades are coming soon. Three new iPhones will launch early next year."
+    },
+    {
+      "type": "statement",
+      "headline": "The source of this report is 9to5Mac.",
+      "accent": "source",
+      "voice": "The source of this report is 9to5Mac. This report comes from 9to5Mac. The headline says three new upgrades are coming soon."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Please subscribe for daily tech news and see more updates."
+    }
+  ]
+}
