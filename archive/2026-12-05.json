@@ -1,0 +1,57 @@
+{
+  "title": "Android 18 Beta 1 Arrives Early on Pixel Phones",
+  "description": "Android 18 Beta 1 arrives early for Pixel phones with new developer features. Source: Android Authority Short news summary",
+  "keywords": [
+    "Android 18",
+    "Beta",
+    "Pixel",
+    "Google",
+    "Developers"
+  ],
+  "tags": [
+    "Android",
+    "Android 18",
+    "Beta",
+    "Pixel",
+    "Google",
+    "Developers",
+    "Tech News",
+    "Mobile"
+  ],
+  "narration": "Android 18 Beta 1 drops early for Pixel phones today, surprising many users who expected a later launch. Google rolls out Android 18 Beta 1 for Pixel phones this week, marking the first public beta of the new version and signaling a faster release cycle. The beta includes new features for developers in this build, such as updated APIs, privacy controls, and performance improvements. The beta launches early, is available now to testers for early testing, and Google confirms the rollout through 9to5Google, giving developers early access. Subscribe for daily tech updates every day and never miss a release, hit the bell to stay informed.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Android 18 Beta 1 Early",
+      "accent": "Early",
+      "voice": "Android 18 Beta 1 drops early for Pixel phones today, surprising many users who expected a later launch."
+    },
+    {
+      "type": "statement",
+      "headline": "Google rolls out Android 18 Beta 1",
+      "accent": "rolls",
+      "voice": "Google rolls out Android 18 Beta 1 for Pixel phones this week, marking the first public beta of the new version and signaling a faster release cycle."
+    },
+    {
+      "type": "statement",
+      "headline": "Beta includes new features for developers",
+      "accent": "features",
+      "voice": "The beta includes new features for developers in this build, such as updated APIs, privacy controls, and performance improvements."
+    },
+    {
+      "type": "cards",
+      "heading": "Key Beta Details",
+      "items": [
+        "Surprise early debut for Pixel",
+        "Beta now available to testers",
+        "Google confirms rollout via 9to5Google"
+      ],
+      "voice": "The beta launches early, is available now to testers for early testing, and Google confirms the rollout through 9to5Google, giving developers early access."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for daily tech updates every day and never miss a release, hit the bell to stay informed."
+    }
+  ]
+}
