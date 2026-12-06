@@ -1,0 +1,57 @@
+{
+  "title": "Is The Verge Bringing Back The Most Pointless App?",
+  "description": "The most pointless app is back. Source: The Verge. This is a short news summary.",
+  "keywords": [
+    "pointless",
+    "app",
+    "back",
+    "Verge",
+    "most"
+  ],
+  "tags": [
+    "pointless",
+    "app",
+    "back",
+    "Verge",
+    "most",
+    "the",
+    "summary",
+    "update"
+  ],
+  "narration": "Yo, the most pointless app is back. The Verge says. The Verge says the app is back. It is one of the most pointless apps ever. Yo it is back most pointless. Yo the app is back most pointless. According to The Verge the app is back. The most pointless app ever is back. Yo it is back The Verge. Yo it is back The Verge most pointless. Most pointless app ever. App is back. The Verge. Subscribe to The Verge.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Pointless App Returns",
+      "accent": "returns",
+      "voice": "Yo, the most pointless app is back. The Verge says."
+    },
+    {
+      "type": "statement",
+      "headline": "It Is The Most Pointless App Ever",
+      "accent": "ever",
+      "voice": "The Verge says the app is back. It is one of the most pointless apps ever. Yo it is back most pointless. Yo the app is back most pointless."
+    },
+    {
+      "type": "statement",
+      "headline": "The Most Pointless App Ever Is Back",
+      "accent": "ever",
+      "voice": "According to The Verge the app is back. The most pointless app ever is back. Yo it is back The Verge. Yo it is back The Verge most pointless."
+    },
+    {
+      "type": "cards",
+      "heading": "App Facts From Verge",
+      "items": [
+        "Most pointless app ever",
+        "App is back",
+        "The Verge"
+      ],
+      "voice": "Most pointless app ever. App is back. The Verge."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe to The Verge."
+    }
+  ]
+}
