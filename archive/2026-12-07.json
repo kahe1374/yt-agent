@@ -1,0 +1,50 @@
+{
+  "title": "Apple could build an App Store for AI agents",
+  "description": "Today's tech headlines. Source: The Verge.",
+  "keywords": [
+    "Apple"
+  ],
+  "tags": [
+    "tech news",
+    "technology",
+    "shorts"
+  ],
+  "narration": "Here is a tech story you should know about today. Apple could build an App Store for AI agents. Apple could build an App Store for AI agents &nbsp;&nbsp; The Verge Siri, Buy Me an iPhone: What Apple's Bet on AI Commerce Means for AAPL Stock &nbsp;&nbsp; Barchart.com Scoop: Apple explores selling its products throug. Also in the news today. Apple Working on New Material Following 'FineWoven' and 'TechWoven'. Also in the news today. James Russell Has Died. He Created the Technology Behind Compact Discs.. Also in the news today. Apple Needs to Reinvent iOS for AI, Not Replace the iPhone. Follow Trend Pulse Daily for tech news every day.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Apple could build an App Store for",
+      "accent": "Apple",
+      "voice": "Here is a tech story you should know about today. Apple could build an App Store for AI agents."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple could build an App Store for AI agents",
+      "accent": "agents",
+      "voice": "Apple could build an App Store for AI agents &nbsp;&nbsp; The Verge Siri, Buy Me an iPhone: What Apple's Bet on AI Commerce Means for AAPL Stock &nbsp;&nbsp; Barchart.com Scoop: Apple explores selling its products throug."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+      "accent": "FineWoven",
+      "voice": "Also in the news today. Apple Working on New Material Following 'FineWoven' and 'TechWoven'."
+    },
+    {
+      "type": "statement",
+      "headline": "James Russell Has Died. He Created the Technology Behind",
+      "accent": "Technology",
+      "voice": "Also in the news today. James Russell Has Died. He Created the Technology Behind Compact Discs.."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple Needs to Reinvent iOS for AI, Not Replace",
+      "accent": "Reinvent",
+      "voice": "Also in the news today. Apple Needs to Reinvent iOS for AI, Not Replace the iPhone."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Follow Trend Pulse Daily for tech news every day."
+    }
+  ]
+}
