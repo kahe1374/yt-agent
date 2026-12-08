@@ -1,0 +1,60 @@
+{
+  "title": "Xbox Now Lets You Sign In with Google or Apple",
+  "description": "Xbox now lets you sign in with a Google or Apple account. Source: The Verge and Xbox Wire This is a short news summary.",
+  "keywords": [
+    "Xbox",
+    "sign-in",
+    "Google",
+    "Apple"
+  ],
+  "tags": [
+    "Xbox",
+    "sign in",
+    "Google",
+    "Apple",
+    "accounts",
+    "The Verge",
+    "Tech news"
+  ],
+  "narration": "Xbox sign-in is changing with Google and Apple. According to The Verge, Xbox now lets you sign in with a Google or Apple account. The Verge says there are faster, simpler ways to sign in with Xbox. Xbox Wire says Xbox announces two new ways to create and sign into accounts. Xbox lets you sign in with Google or Apple. Xbox lets you sign in with Google or Apple. Xbox announces two new ways to sign into accounts. Faster, Simpler Ways to Sign In with XBOX. Two new ways to create and sign into accounts. Xbox has faster and simpler sign-in ways. Follow for daily tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Xbox Sign-In Changes",
+      "accent": "Sign-In",
+      "voice": "Xbox sign-in is changing with Google and Apple. According to The Verge, Xbox now lets you sign in with a Google or Apple account. The Verge says there are faster, simpler ways to sign in with Xbox. Xbox Wire says Xbox announces two new ways to create and sign into accounts."
+    },
+    {
+      "type": "statement",
+      "headline": "Xbox lets you sign in with Google or Apple.",
+      "accent": "lets",
+      "voice": "Xbox lets you sign in with Google or Apple."
+    },
+    {
+      "type": "cards",
+      "heading": "Xbox Sign-In Facts",
+      "items": [
+        "Xbox lets you sign in with Google or Apple",
+        "Xbox announces two new ways to sign into accounts",
+        "Faster, Simpler Ways to Sign In with XBOX"
+      ],
+      "voice": "Xbox lets you sign in with Google or Apple. Xbox announces two new ways to sign into accounts. Faster, Simpler Ways to Sign In with XBOX."
+    },
+    {
+      "type": "statement",
+      "headline": "new ways to create and sign into accounts",
+      "voice": "Two new ways to create and sign into accounts."
+    },
+    {
+      "type": "statement",
+      "headline": "Xbox has faster and simpler sign-in ways.",
+      "accent": "faster",
+      "voice": "Xbox has faster and simpler sign-in ways."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Follow for daily tech news."
+    }
+  ]
+}
