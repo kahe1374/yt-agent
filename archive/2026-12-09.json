@@ -1,0 +1,65 @@
+{
+  "title": "Mophie Juice Pack Extreme: Do-It-All iPhone Case",
+  "description": "Mophie's Juice Pack Extreme case adds battery MagSafe and kickstand for iPhone. Source: The Verge A short news summary.",
+  "keywords": [
+    "mophie",
+    "juice pack",
+    "iphone",
+    "case",
+    "magsafe"
+  ],
+  "tags": [
+    "mophie",
+    "juice pack extreme",
+    "iphone case",
+    "magsafe",
+    "kickstand",
+    "battery",
+    "accessory",
+    "tech"
+  ],
+  "narration": "Mophie's case packs battery MagSafe kickstand The Verge reveals Mophie's case includes battery MagSafe and kickstand for iPhone users. It is the do-it-all iPhone case. Mophie's Juice Pack Extreme is the case. Mophie's case has battery. The Verge says Mophie case includes battery MagSafe and kickstand. It has battery MagSafe. The Verge reports this case. The Verge says this. The Verge says the case has MagSafe and kickstand. It also has MagSafe. It has kickstand. The Verge says iPhone has do-it-all case. It includes battery MagSafe. It has battery and kickstand. Subscribe for daily tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Mophie Juice Pack Case",
+      "accent": "Mophie",
+      "voice": "Mophie's case packs battery MagSafe kickstand"
+    },
+    {
+      "type": "cards",
+      "heading": "Mophie Juice Pack Features",
+      "accent": "Mophie",
+      "items": [
+        "battery included",
+        "MagSafe support",
+        "kickstand feature"
+      ],
+      "voice": "The Verge reveals Mophie's case includes battery MagSafe and kickstand for iPhone users. It is the do-it-all iPhone case. Mophie's Juice Pack Extreme is the case. Mophie's case has battery."
+    },
+    {
+      "type": "statement",
+      "headline": "Mophie case includes battery MagSafe",
+      "accent": "Mophie",
+      "voice": "The Verge says Mophie case includes battery MagSafe and kickstand. It has battery MagSafe. The Verge reports this case. The Verge says this."
+    },
+    {
+      "type": "statement",
+      "headline": "The case has MagSafe and kickstand",
+      "accent": "case",
+      "voice": "The Verge says the case has MagSafe and kickstand. It also has MagSafe. It has kickstand."
+    },
+    {
+      "type": "statement",
+      "headline": "iPhone has do-it-all case",
+      "accent": "iPhone",
+      "voice": "The Verge says iPhone has do-it-all case. It includes battery MagSafe. It has battery and kickstand."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "accent": "Follow",
+      "voice": "Subscribe for daily tech news."
+    }
+  ]
+}
