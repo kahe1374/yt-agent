@@ -1,0 +1,63 @@
+{
+  "title": "Apple iOS 27.3 Launches Next Week",
+  "description": "Apple iOS 27.3 launches next week with a new feature Source: MacRumors This is a short news summary.",
+  "keywords": [
+    "ios",
+    "27.3",
+    "apple",
+    "feature",
+    "update"
+  ],
+  "tags": [
+    "ios",
+    "27.3",
+    "apple",
+    "feature",
+    "update",
+    "macrumors",
+    "news",
+    "shorts"
+  ],
+  "narration": "ios 27.3 launches next week rc builds of ios 27.3 land as full release nears. full release nears as rc builds of ios 27.3 land apple brings a cool new feature. rc builds of ios 27.3 land as full release nears. ios 27.3 launches next week full release nears as rc builds of ios 27.3 land. apple brings a cool new feature. ios 27.3 launches next week rc builds of ios 27.3 land as full release nears. full release nears. apple brings a cool new feature subscribe for daily tech updates now",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "ios 27.3 launches",
+      "accent": "ios",
+      "voice": "ios 27.3 launches next week"
+    },
+    {
+      "type": "cards",
+      "heading": "ios 27.3 update",
+      "items": [
+        "apple brings a cool new feature",
+        "ios 27.3 launches next week",
+        "full release nears"
+      ],
+      "voice": "rc builds of ios 27.3 land as full release nears. full release nears as rc builds of ios 27.3 land"
+    },
+    {
+      "type": "statement",
+      "headline": "apple brings a cool new feature",
+      "accent": "feature",
+      "voice": "apple brings a cool new feature. rc builds of ios 27.3 land as full release nears. ios 27.3 launches next week"
+    },
+    {
+      "type": "statement",
+      "headline": "full release nears ios 27.3",
+      "accent": "ios",
+      "voice": "full release nears as rc builds of ios 27.3 land. apple brings a cool new feature. ios 27.3 launches next week"
+    },
+    {
+      "type": "statement",
+      "headline": "the cool new feature ios 27.3",
+      "accent": "feature",
+      "voice": "rc builds of ios 27.3 land as full release nears. full release nears. apple brings a cool new feature"
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "subscribe for daily tech updates now"
+    }
+  ]
+}
