@@ -1,0 +1,63 @@
+{
+  "title": "Microsoft Responds to Xbox Boycott Call at Game Awards",
+  "description": "Microsoft addresses a developer's Xbox boycott call and Free Palestine remarks during The Game Awards acceptance speech. Source: Variety Short tech news summary.",
+  "keywords": [
+    "Microsoft",
+    "Xbox",
+    "Game Awards",
+    "boycott",
+    "human rights"
+  ],
+  "tags": [
+    "Microsoft",
+    "Xbox",
+    "Game Awards 2026",
+    "Big Walk",
+    "boycott",
+    "human rights",
+    "tech news",
+    "gaming"
+  ],
+  "narration": "A developer called for an Xbox boycott on stage. It happened during The Game Awards acceptance speech. Microsoft responded quickly to the controversy. The company says it takes human rights seriously. The Big Walk developer mentioned Palestine during the ceremony. This sparked immediate reaction online. The developer urged viewers to boycott Xbox. Microsoft issued a formal human rights statement. The Game Awards became a platform for protest. Variety reports Microsoft addressed the situation directly. The response emphasized human rights commitments. Subscribe for more tech news updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Dev Calls Xbox Boycott On Stage",
+      "accent": "Boycott",
+      "voice": "A developer called for an Xbox boycott on stage. It happened during The Game Awards acceptance speech."
+    },
+    {
+      "type": "statement",
+      "headline": "Microsoft Says It Takes Human Rights Seriously",
+      "accent": "Seriously",
+      "voice": "Microsoft responded quickly to the controversy. The company says it takes human rights seriously."
+    },
+    {
+      "type": "statement",
+      "headline": "Big Walk Developer Mentions Palestine",
+      "accent": "Palestine",
+      "voice": "The Big Walk developer mentioned Palestine during the ceremony. This sparked immediate reaction online."
+    },
+    {
+      "type": "cards",
+      "heading": "Key Facts",
+      "items": [
+        "Developer urged viewers to boycott Xbox",
+        "Microsoft issued human rights statement",
+        "Game Awards became platform for protest"
+      ],
+      "voice": "The developer urged viewers to boycott Xbox. Microsoft issued a formal human rights statement. The Game Awards became a platform for protest."
+    },
+    {
+      "type": "statement",
+      "headline": "Variety Reports Microsoft Official Response",
+      "accent": "Response",
+      "voice": "Variety reports Microsoft addressed the situation directly. The response emphasized human rights commitments."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more tech news updates."
+    }
+  ]
+}
