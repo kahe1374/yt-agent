@@ -1,0 +1,60 @@
+{
+  "title": "YouTube Music Redesign: New Lyrics View",
+  "description": "YouTube Music is adding a split view for lyrics on Android devices. Source: 9to5Google This is a short news summary.",
+  "keywords": [
+    "YouTube Music",
+    "Android update",
+    "music app",
+    "lyrics redesign"
+  ],
+  "tags": [
+    "YouTube",
+    "Android",
+    "Tech News",
+    "YouTube Music",
+    "App Update",
+    "Google"
+  ],
+  "narration": "YouTube Music is changing how you see lyrics. According to 9to5Google, a redesign is adding a split view for lyrics on Android. This update means lyrics will finally stop hogging your whole screen while a song plays. This new Now Playing redesign is specifically for Android users. The update allows you to see more than just the text. The split view is part of the YouTube Music Now Playing redesign. Subscribe for more quick tech updates every day.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "YouTube Music lyrics redesign",
+      "accent": "redesign",
+      "voice": "YouTube Music is changing how you see lyrics."
+    },
+    {
+      "type": "cards",
+      "heading": "What is changing",
+      "items": [
+        "New split view for lyrics",
+        "Available on Android devices",
+        "Lyrics stop hogging the screen"
+      ],
+      "voice": "According to 9to5Google, a redesign is adding a split view for lyrics on Android. This update means lyrics will finally stop hogging your whole screen while a song plays."
+    },
+    {
+      "type": "statement",
+      "headline": "The update targets Android users",
+      "accent": "Android",
+      "voice": "This new Now Playing redesign is specifically for Android users."
+    },
+    {
+      "type": "statement",
+      "headline": "Lyrics no longer fill the screen",
+      "accent": "fill",
+      "voice": "The update allows you to see more than just the text."
+    },
+    {
+      "type": "statement",
+      "headline": "A new split view arrives",
+      "accent": "split",
+      "voice": "The split view is part of the YouTube Music Now Playing redesign."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more quick tech updates every day."
+    }
+  ]
+}
