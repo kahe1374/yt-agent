@@ -1,0 +1,50 @@
+{
+  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "description": "Today's tech headlines. Source: BleepingComputer.",
+  "keywords": [
+    "cyberattacks"
+  ],
+  "tags": [
+    "tech news",
+    "technology",
+    "shorts"
+  ],
+  "narration": "Here is a tech story you should know about today. AI-powered cyberattacks can be disrupted by Tetris, Breakout. AI-powered cyberattacks can be disrupted by Tetris, Breakout &nbsp;&nbsp; BleepingComputer Researchers derailed AI cyberattacks with video games &nbsp;&nbsp; The Verge Researchers Trick Offensive AI Agents Into Playing V. Also in the news today. Google opens Android Auto beta to everyone as redesign rolls out. Also in the news today. Wordle today: The answer and hints for December 12, 2026. Also in the news today. How to know if your Galaxy will get One UI 9.5, and why 2023 devices like the S23 are out of luck. Follow Trend Pulse Daily for tech news every day.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "AI-powered cyberattacks can be disrupted",
+      "accent": "cyberattacks",
+      "voice": "Here is a tech story you should know about today. AI-powered cyberattacks can be disrupted by Tetris, Breakout."
+    },
+    {
+      "type": "statement",
+      "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout &nbsp;&nbsp;",
+      "accent": "cyberattacks",
+      "voice": "AI-powered cyberattacks can be disrupted by Tetris, Breakout &nbsp;&nbsp; BleepingComputer Researchers derailed AI cyberattacks with video games &nbsp;&nbsp; The Verge Researchers Trick Offensive AI Agents Into Playing V."
+    },
+    {
+      "type": "statement",
+      "headline": "Google opens Android Auto beta to everyone as redesign",
+      "accent": "everyone",
+      "voice": "Also in the news today. Google opens Android Auto beta to everyone as redesign rolls out."
+    },
+    {
+      "type": "statement",
+      "headline": "Wordle today: The answer and hints for December 12,",
+      "accent": "December",
+      "voice": "Also in the news today. Wordle today: The answer and hints for December 12, 2026."
+    },
+    {
+      "type": "statement",
+      "headline": "How to know if your Galaxy will get One",
+      "accent": "Galaxy",
+      "voice": "Also in the news today. How to know if your Galaxy will get One UI 9.5, and why 2023 devices like the S23 are out of luck."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Follow Trend Pulse Daily for tech news every day."
+    }
+  ]
+}
