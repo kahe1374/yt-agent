@@ -1,0 +1,60 @@
+{
+  "title": "Apple Watch May Get Full Redesign With watchOS 28?",
+  "description": "Apple Watch may receive a full redesign alongside major changes to watchOS 28 next year. Source: MacRumors This is a short news summary.",
+  "keywords": [
+    "Apple Watch",
+    "watchOS 28",
+    "redesign",
+    "Apple"
+  ],
+  "tags": [
+    "Apple Watch",
+    "watchOS 28",
+    "Apple Watch redesign",
+    "Apple news",
+    "tech news",
+    "smartwatch"
+  ],
+  "narration": "Is Apple Watch getting a total redesign? MacRumors reports a major change may be coming next year. According to MacRumors, Apple Watch may receive a full redesign alongside major changes to watchOS 28 next year. 9to5Mac reports Apple is planning multiple Apple Watch redesigns, with a watchOS rethink reported for 2027. That report also points to major changes for watchOS 28 next year, alongside the possible Apple Watch redesign, according to MacRumors. So the reports mention three things in total: a possible full Apple Watch redesign, major changes to watchOS 28, and a watchOS rethink reported for 2027. Follow for daily tech news and subscribe for more updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Apple Watch Full Redesign?",
+      "accent": "Redesign",
+      "voice": "Is Apple Watch getting a total redesign? MacRumors reports a major change may be coming next year."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple Watch may receive a full redesign",
+      "accent": "redesign",
+      "voice": "According to MacRumors, Apple Watch may receive a full redesign alongside major changes to watchOS 28 next year."
+    },
+    {
+      "type": "stat",
+      "value": "2027",
+      "label": "Year for reported watchOS rethink",
+      "voice": "9to5Mac reports Apple is planning multiple Apple Watch redesigns, with a watchOS rethink reported for 2027."
+    },
+    {
+      "type": "statement",
+      "headline": "watchOS 28 may bring major changes next year",
+      "accent": "changes",
+      "voice": "That report also points to major changes for watchOS 28 next year, alongside the possible Apple Watch redesign, according to MacRumors."
+    },
+    {
+      "type": "cards",
+      "heading": "What the reports say",
+      "items": [
+        "Apple Watch may receive full redesign",
+        "Major changes reported for watchOS 28",
+        "watchOS rethink reported for 2027"
+      ],
+      "voice": "So the reports mention three things in total: a possible full Apple Watch redesign, major changes to watchOS 28, and a watchOS rethink reported for 2027."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Follow for daily tech news and subscribe for more updates."
+    }
+  ]
+}
