@@ -1,0 +1,56 @@
+{
+  "title": "AI Agents Distracted by Video Games, Study Finds",
+  "description": "A study finds AI agents get distracted by video games, and Tetris and Pong could slow AI cyberattacks. Source: The Guardian, Mashable This is a short news summary.",
+  "keywords": [
+    "AI agents",
+    "video games",
+    "Tetris",
+    "Pong",
+    "cyberattacks"
+  ],
+  "tags": [
+    "AI agents",
+    "video games",
+    "Tetris",
+    "Pong",
+    "AI cyberattacks",
+    "tech news",
+    "study finds"
+  ],
+  "narration": "Even AI agents can lose focus fast. What distracts them so easily? According to The Guardian, a study finds AI agents get distracted by video games. That is the finding reported by The Guardian. The study is about AI agents themselves getting distracted. Researchers say video games can pull their attention away. Mashable reports Tetris and Pong could slow down AI cyberattacks, researchers say. The games named are Tetris and Pong. Both could slow AI cyberattacks. Mashable also reports you can derail AI-powered hackers this way. Researchers say Tetris and Pong could slow down AI cyberattacks. That is why these games are getting attention. Subscribe for more short tech news summaries every day.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "AI Agents Love Games?",
+      "accent": "Games",
+      "voice": "Even AI agents can lose focus fast. What distracts them so easily? According to The Guardian, a study finds AI agents get distracted by video games."
+    },
+    {
+      "type": "statement",
+      "headline": "A study found AI agents lose focus",
+      "accent": "study",
+      "voice": "That is the finding reported by The Guardian. The study is about AI agents themselves getting distracted. Researchers say video games can pull their attention away."
+    },
+    {
+      "type": "cards",
+      "heading": "Games Named in Reports",
+      "items": [
+        "AI agents distracted by video games",
+        "Tetris could slow AI cyberattacks",
+        "Pong could slow AI cyberattacks"
+      ],
+      "voice": "Mashable reports Tetris and Pong could slow down AI cyberattacks, researchers say. The games named are Tetris and Pong. Both could slow AI cyberattacks."
+    },
+    {
+      "type": "statement",
+      "headline": "Games could derail AI-powered hackers entirely",
+      "accent": "derail",
+      "voice": "Mashable also reports you can derail AI-powered hackers this way. Researchers say Tetris and Pong could slow down AI cyberattacks. That is why these games are getting attention."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more short tech news summaries every day."
+    }
+  ]
+}
