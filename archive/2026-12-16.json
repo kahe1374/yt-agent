@@ -1,0 +1,60 @@
+{
+  "title": "OpenAI Skydive: Changing the Attention Economy",
+  "description": "OpenAI Skydive is impacting the digital attention economy. Source: Yahoo Finance This is a short news summary.",
+  "keywords": [
+    "OpenAI",
+    "Skydive",
+    "AI",
+    "Attention Economy"
+  ],
+  "tags": [
+    "OpenAI",
+    "Skydive",
+    "Tech News",
+    "Artificial Intelligence",
+    "Digital Economy",
+    "AI Trends"
+  ],
+  "narration": "OpenAI Skydive is shaking up the digital world. According to Yahoo Finance, this move upends the digital attention economy. It is creating a major shift in how digital attention works. The technology is disrupting established models of engagement. This development marks a significant change for the industry. The impact of Skydive continues to grow. Subscribe for more daily updates on the latest technology news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "OpenAI Skydive is changing everything",
+      "accent": "changing",
+      "voice": "OpenAI Skydive is shaking up the digital world."
+    },
+    {
+      "type": "statement",
+      "headline": "The attention economy is shifting",
+      "accent": "shifting",
+      "voice": "According to Yahoo Finance, this move upends the digital attention economy."
+    },
+    {
+      "type": "cards",
+      "heading": "What Skydive does",
+      "items": [
+        "Impacts digital attention",
+        "Changes user engagement",
+        "Disrupts current models"
+      ],
+      "voice": "It is creating a major shift in how digital attention works. The technology is disrupting established models of engagement."
+    },
+    {
+      "type": "statement",
+      "headline": "New AI tools disrupt markets",
+      "accent": "disrupt",
+      "voice": "This development marks a significant change for the industry."
+    },
+    {
+      "type": "statement",
+      "headline": "Skydive impacts digital landscapes",
+      "accent": "landscapes",
+      "voice": "The impact of Skydive continues to grow."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more daily updates on the latest technology news."
+    }
+  ]
+}
