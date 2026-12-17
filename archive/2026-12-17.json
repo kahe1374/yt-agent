@@ -1,0 +1,59 @@
+{
+  "title": "iOS 27.3 Updates Apple Calendar App",
+  "description": "iOS 27.3 upgrades Apple's Calendar app according to 9to5Mac. Source: 9to5Mac This is a short news summary.",
+  "keywords": [
+    "iOS 27.3",
+    "Apple Calendar",
+    "software update",
+    "9to5Mac"
+  ],
+  "tags": [
+    "iOS 27.3",
+    "Apple Calendar",
+    "9to5Mac",
+    "software update",
+    "Apple news"
+  ],
+  "narration": "iOS 27.3 is the version that may change Apple's Calendar app. According to 9to5Mac, iOS 27.3 upgrades Apple's Calendar app. The version number is 27.3. The app involved is Apple's Calendar. The update targets the Calendar app. The source is 9to5Mac. This is a software update for Apple's Calendar app. The key facts are iOS 27.3, Apple's Calendar app, and 9to5Mac. The update is from 9to5Mac. It changes the Calendar app. The version is 27.3. The app is Apple's Calendar. The update is for the Calendar app. The source is 9to5Mac. The update is from 9to5Mac. Follow for daily tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "iOS 27.3 Alters Calendar App",
+      "accent": "Alters",
+      "voice": "iOS 27.3 is the version that may change Apple's Calendar app."
+    },
+    {
+      "type": "statement",
+      "headline": "According to 9to5Mac, iOS 27.3 upgrades Apple's Calendar app.",
+      "accent": "upgrades",
+      "voice": "According to 9to5Mac, iOS 27.3 upgrades Apple's Calendar app. The version number is 27.3. The app involved is Apple's Calendar."
+    },
+    {
+      "type": "statement",
+      "headline": "The update targets the Calendar app.",
+      "accent": "targets",
+      "voice": "The update targets the Calendar app. The source is 9to5Mac. This is a software update for Apple's Calendar app."
+    },
+    {
+      "type": "cards",
+      "heading": "Key Facts",
+      "items": [
+        "iOS 27.3",
+        "Apple's Calendar app",
+        "9to5Mac"
+      ],
+      "voice": "The key facts are iOS 27.3, Apple's Calendar app, and 9to5Mac. The update is from 9to5Mac."
+    },
+    {
+      "type": "statement",
+      "headline": "It changes the Calendar app.",
+      "accent": "changes",
+      "voice": "It changes the Calendar app. The version is 27.3. The app is Apple's Calendar. The update is for the Calendar app. The source is 9to5Mac. The update is from 9to5Mac."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Follow for daily tech news."
+    }
+  ]
+}
