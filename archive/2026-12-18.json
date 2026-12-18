@@ -1,0 +1,55 @@
+{
+  "title": "Apple Siri AI Cap: What We Know",
+  "description": "Apple is reportedly capping Siri AI according to WSJ. Source: WSJ This is a short news summary.",
+  "keywords": [
+    "Apple",
+    "Siri",
+    "AI",
+    "WSJ",
+    "News"
+  ],
+  "tags": [
+    "Apple",
+    "Siri",
+    "AI",
+    "WSJ",
+    "tech news",
+    "technology"
+  ],
+  "narration": "Apple is capping Siri AI. According to WSJ, Apple is capping Siri AI. The story does not explain what the cap is. It does not say when the cap begins. It does not say which devices are affected. No price is mentioned. It does not give a release date. The report says it gives users more reas. The word reas is cut off in the text. We do not know what it means. The snippet ends right there. Apple is capping Siri AI. Users get more reas. WSJ is the source. No other details are given. Subscribe for daily tech news updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Apple Caps Siri AI",
+      "accent": "Siri",
+      "voice": "Apple is capping Siri AI."
+    },
+    {
+      "type": "statement",
+      "headline": "WSJ Reports On Siri AI",
+      "accent": "Reports",
+      "voice": "According to WSJ, Apple is capping Siri AI. The story does not explain what the cap is. It does not say when the cap begins. It does not say which devices are affected. No price is mentioned. It does not give a release date."
+    },
+    {
+      "type": "statement",
+      "headline": "Users Get More Reas",
+      "accent": "Reas",
+      "voice": "The report says it gives users more reas. The word reas is cut off in the text. We do not know what it means. The snippet ends right there."
+    },
+    {
+      "type": "cards",
+      "heading": "Key Facts",
+      "items": [
+        "Apple is capping Siri AI",
+        "Users get more reas",
+        "WSJ is the source"
+      ],
+      "voice": "Apple is capping Siri AI. Users get more reas. WSJ is the source. No other details are given."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for daily tech news updates."
+    }
+  ]
+}
