@@ -1,0 +1,56 @@
+{
+  "title": "Google AI Overviews Blocked by New Extension",
+  "description": "A browser extension blocks Google AI Overviews while EFF demands an official off switch. Source: Lifehacker, TechCrunch Short tech news summary.",
+  "keywords": [
+    "Google",
+    "AI Overviews",
+    "browser extension",
+    "EFF"
+  ],
+  "tags": [
+    "Google",
+    "AI",
+    "Search",
+    "Browser Extension",
+    "EFF",
+    "Tech News",
+    "Privacy",
+    "AI Overviews"
+  ],
+  "narration": "A new extension blocks Google AI Overviews completely. Lifehacker reports it works for good right now online today right now. The Electronic Frontier Foundation publicly calls on Google to let every single user turn off AI in Search across the board immediately today right now. TechCrunch reports that EFF has now launched its very own AI removing extension to increase pressure on Google to act fast right now today. Lifehacker confirms the extension blocks AI Overviews for good while EFF demands an official off toggle and launches a competing removal tool. Subscribe right now for daily tech news delivered in under sixty seconds every single day without fail now.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Extension Blocks Google AI Overviews",
+      "accent": "Blocks",
+      "voice": "A new extension blocks Google AI Overviews completely. Lifehacker reports it works for good right now online today right now."
+    },
+    {
+      "type": "statement",
+      "headline": "EFF demands Google let users turn off AI",
+      "accent": "demands",
+      "voice": "The Electronic Frontier Foundation publicly calls on Google to let every single user turn off AI in Search across the board immediately today right now."
+    },
+    {
+      "type": "statement",
+      "headline": "EFF launches its own AI removal extension",
+      "accent": "launches",
+      "voice": "TechCrunch reports that EFF has now launched its very own AI removing extension to increase pressure on Google to act fast right now today."
+    },
+    {
+      "type": "cards",
+      "heading": "Key facts",
+      "items": [
+        "Extension blocks AI Overviews for good",
+        "EFF demands Google add off toggle",
+        "EFF launches competing AI removal tool"
+      ],
+      "voice": "Lifehacker confirms the extension blocks AI Overviews for good while EFF demands an official off toggle and launches a competing removal tool."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe right now for daily tech news delivered in under sixty seconds every single day without fail now."
+    }
+  ]
+}
