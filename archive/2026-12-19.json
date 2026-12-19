@@ -1,56 +1,56 @@
 {
-  "title": "Google AI Overviews Blocked by New Extension",
-  "description": "A browser extension blocks Google AI Overviews while EFF demands an official off switch. Source: Lifehacker, TechCrunch Short tech news summary.",
+  "title": "OpenAI Skydive: Is It a Security Risk?",
+  "description": "Axios reports that OpenAI's Skydive voice tool hides a security problem. Source: Axios This is a short news summary.",
   "keywords": [
-    "Google",
-    "AI Overviews",
-    "browser extension",
-    "EFF"
+    "OpenAI",
+    "Skydive",
+    "security",
+    "voice",
+    "AI"
   ],
   "tags": [
-    "Google",
+    "OpenAI",
+    "Skydive",
+    "tech news",
+    "security",
+    "voice control",
     "AI",
-    "Search",
-    "Browser Extension",
-    "EFF",
-    "Tech News",
-    "Privacy",
-    "AI Overviews"
+    "Axios"
   ],
-  "narration": "A new extension blocks Google AI Overviews completely. Lifehacker reports it works for good right now online today right now. The Electronic Frontier Foundation publicly calls on Google to let every single user turn off AI in Search across the board immediately today right now. TechCrunch reports that EFF has now launched its very own AI removing extension to increase pressure on Google to act fast right now today. Lifehacker confirms the extension blocks AI Overviews for good while EFF demands an official off toggle and launches a competing removal tool. Subscribe right now for daily tech news delivered in under sixty seconds every single day without fail now.",
+  "narration": "OpenAI's Skydive has a hidden security problem. That is what Axios is reporting today. The outlet calls it a security nightmare inside the new voice tool. The report comes from Axios. OpenAI built Skydive to let people talk to their computers. The headline uses the word nightmare to describe the issue. ChatGPT's Skydive voice control is now part of the conversation. The idea is to tell your computer what to do using only your voice. Axios warns about the risks. The report mentions Skydive and OpenAI together. It also references New York Magazine coverage of the tool. Subscribe for daily tech news updates.",
   "scenes": [
     {
       "type": "hook",
-      "headline": "Extension Blocks Google AI Overviews",
-      "accent": "Blocks",
-      "voice": "A new extension blocks Google AI Overviews completely. Lifehacker reports it works for good right now online today right now."
+      "headline": "OpenAI Skydive Security Risk",
+      "accent": "Skydive",
+      "voice": "OpenAI's Skydive has a hidden security problem. That is what Axios is reporting today."
     },
     {
       "type": "statement",
-      "headline": "EFF demands Google let users turn off AI",
-      "accent": "demands",
-      "voice": "The Electronic Frontier Foundation publicly calls on Google to let every single user turn off AI in Search across the board immediately today right now."
+      "headline": "Axios calls it a security nightmare.",
+      "accent": "nightmare",
+      "voice": "The outlet calls it a security nightmare inside the new voice tool. The report comes from Axios. OpenAI built Skydive to let people talk to their computers. The headline uses the word nightmare to describe the issue."
     },
     {
       "type": "statement",
-      "headline": "EFF launches its own AI removal extension",
-      "accent": "launches",
-      "voice": "TechCrunch reports that EFF has now launched its very own AI removing extension to increase pressure on Google to act fast right now today."
+      "headline": "Skydive lets you speak to computers.",
+      "accent": "computers",
+      "voice": "ChatGPT's Skydive voice control is now part of the conversation. The idea is to tell your computer what to do using only your voice."
     },
     {
       "type": "cards",
-      "heading": "Key facts",
+      "heading": "Key Facts About Skydive",
       "items": [
-        "Extension blocks AI Overviews for good",
-        "EFF demands Google add off toggle",
-        "EFF launches competing AI removal tool"
+        "OpenAI created the Skydive voice tool",
+        "ChatGPT's Skydive offers voice control",
+        "Axios calls it a security nightmare"
       ],
-      "voice": "Lifehacker confirms the extension blocks AI Overviews for good while EFF demands an official off toggle and launches a competing removal tool."
+      "voice": "Axios warns about the risks. The report mentions Skydive and OpenAI together. It also references New York Magazine coverage of the tool."
     },
     {
       "type": "cta",
       "headline": "Follow for daily tech news",
-      "voice": "Subscribe right now for daily tech news delivered in under sixty seconds every single day without fail now."
+      "voice": "Subscribe for daily tech news updates."
     }
   ]
 }
