@@ -1,0 +1,52 @@
+{
+  "title": "Epic Games Bans AI Training on Products",
+  "description": "Epic Games plans to ban AI training on its products in an ironic twist. Source: Polygon This is a short news summary.",
+  "keywords": [
+    "Epic",
+    "AI",
+    "GTA",
+    "Sweeney",
+    "Polygon"
+  ],
+  "tags": [
+    "Epic Games",
+    "AI training",
+    "GTA VI",
+    "Tim Sweeney",
+    "Polygon",
+    "tech news",
+    "video games"
+  ],
+  "narration": "Epic Games is banning AI training on its products. The ban is set by Epic Games. It applies to Epic products. Polygon reports the decision is an ironic twist. The story comes from Polygon. The Verge notes that AI cannot make GTA VI. The game is Grand Theft Auto VI. Epic's Tim Sweeney has taken aim at Kotaku over AI. An ex-executive has branded critics in the dispute. The comments come amid the AI training ban. Kotaku is the outlet named by Sweeney. The dispute involves AI coverage. Click subscribe for more tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Epic Blocks AI Training",
+      "accent": "Blocks",
+      "voice": "Epic Games is banning AI training on its products. The ban is set by Epic Games. It applies to Epic products."
+    },
+    {
+      "type": "statement",
+      "headline": "Polygon Calls It an Ironic Twist.",
+      "accent": "Ironic",
+      "voice": "Polygon reports the decision is an ironic twist. The story comes from Polygon."
+    },
+    {
+      "type": "statement",
+      "headline": "The Verge Discusses GTA VI Limits.",
+      "accent": "GTA",
+      "voice": "The Verge notes that AI cannot make GTA VI. The game is Grand Theft Auto VI."
+    },
+    {
+      "type": "statement",
+      "headline": "Sweeney Takes Aim at Kotaku.",
+      "accent": "Sweeney",
+      "voice": "Epic's Tim Sweeney has taken aim at Kotaku over AI. An ex-executive has branded critics in the dispute. The comments come amid the AI training ban. Kotaku is the outlet named by Sweeney. The dispute involves AI coverage."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Click subscribe for more tech news."
+    }
+  ]
+}
