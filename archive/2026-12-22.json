@@ -1,0 +1,60 @@
+{
+  "title": "Card-Sized Android Phone Debuts with 5G and Flip-Up Camera",
+  "description": "A card-sized Android phone debuts with 5G, a flip-up camera, and the latest chipset. Source: Notebookcheck This is a short news summary.",
+  "keywords": [
+    "card-sized Android",
+    "5G",
+    "flip-up camera",
+    "latest chipset"
+  ],
+  "tags": [
+    "card-sized phone",
+    "Android phone",
+    "5G",
+    "flip-up camera",
+    "latest chipset",
+    "Notebookcheck"
+  ],
+  "narration": "A card-sized Android phone debuts. According to Notebookcheck, it has 5G connectivity. The phone is card-sized. Phone debut facts. It has 5G connectivity. It has a flip-up camera. It has the latest chipset. The MindOne Pro phone is getting 5G. The MindOne Pro phone is getting a faster processor. The source is Notebookcheck. This is a short news summary. This is a short news summary. The phone has 5G. The phone has a flip-up camera. The phone has the latest chipset. The MindOne Pro phone is getting 5G. The MindOne Pro phone is getting a faster processor. Please subscribe for daily tech news.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "A card-sized Android phone debuts",
+      "accent": "Android",
+      "voice": "A card-sized Android phone debuts. According to Notebookcheck, it has 5G connectivity. The phone is card-sized."
+    },
+    {
+      "type": "cards",
+      "heading": "Phone Debut Facts",
+      "items": [
+        "It has 5G connectivity",
+        "It has a flip-up camera",
+        "It has the latest chipset"
+      ],
+      "voice": "Phone debut facts. It has 5G connectivity. It has a flip-up camera. It has the latest chipset."
+    },
+    {
+      "type": "statement",
+      "headline": "The MindOne Pro phone is getting 5G.",
+      "accent": "MindOne",
+      "voice": "The MindOne Pro phone is getting 5G. The MindOne Pro phone is getting a faster processor. The source is Notebookcheck. This is a short news summary."
+    },
+    {
+      "type": "statement",
+      "headline": "This is a short news summary.",
+      "accent": "short",
+      "voice": "This is a short news summary. The phone has 5G. The phone has a flip-up camera."
+    },
+    {
+      "type": "statement",
+      "headline": "The phone has the latest chipset.",
+      "accent": "latest",
+      "voice": "The phone has the latest chipset. The MindOne Pro phone is getting 5G. The MindOne Pro phone is getting a faster processor."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Please subscribe for daily tech news."
+    }
+  ]
+}
