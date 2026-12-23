@@ -1,0 +1,53 @@
+{
+  "title": "Arc Browser Shuts Down: What Happened?",
+  "description": "Arc Browser is shutting down on Mac and Windows. Source: The Verge This is a short news summary.",
+  "keywords": [
+    "Arc",
+    "browser",
+    "shutdown",
+    "Mac",
+    "Windows"
+  ],
+  "tags": [
+    "Arc Browser",
+    "tech news",
+    "browser shutdown",
+    "Mac",
+    "Windows",
+    "The Verge",
+    "shorts",
+    "technology"
+  ],
+  "narration": "The Arc browser is shutting down today. The Verge says Arc is dead but also everywhere. This news comes from The Verge. MacRumors reports Arc Browser for Mac and Windows shuts down today. The shutdown covers the Mac and Windows versions of Arc. MacRumors published the report today. TidBITS notes byearc compares 132 replacement browsers. The list from byearc includes 132 replacements. TidBITS wrote about the comparison. The Verge headline says Arc is dead but also everywhere. The Verge is the outlet behind the report. The story focuses on Arc status. It also mentions Arc is everywhere. Subscribe for more tech news every day.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Arc Browser Is Dead",
+      "accent": "Dead",
+      "voice": "The Arc browser is shutting down today. The Verge says Arc is dead but also everywhere. This news comes from The Verge."
+    },
+    {
+      "type": "statement",
+      "headline": "Mac and Windows Lose Arc Today",
+      "accent": "Windows",
+      "voice": "MacRumors reports Arc Browser for Mac and Windows shuts down today. The shutdown covers the Mac and Windows versions of Arc. MacRumors published the report today."
+    },
+    {
+      "type": "statement",
+      "headline": "132 Replacement Browsers Are Listed",
+      "accent": "Replacement",
+      "voice": "TidBITS notes byearc compares 132 replacement browsers. The list from byearc includes 132 replacements. TidBITS wrote about the comparison."
+    },
+    {
+      "type": "statement",
+      "headline": "Arc Is Dead but Everywhere",
+      "accent": "Everywhere",
+      "voice": "The Verge headline says Arc is dead but also everywhere. The Verge is the outlet behind the report. The story focuses on Arc status. It also mentions Arc is everywhere."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more tech news every day."
+    }
+  ]
+}
