@@ -1,0 +1,63 @@
+{
+  "title": "Friend's AI Pendant $999 Monthly",
+  "description": "Friend's AI pendant now costs $999 per month and does errands. Source: The Verge This is a short news summary.",
+  "keywords": [
+    "AI",
+    "pendant",
+    "$999",
+    "errands",
+    "monthly"
+  ],
+  "tags": [
+    "ai",
+    "pendant",
+    "999",
+    "errands",
+    "monthly",
+    "tech",
+    "verge",
+    "techcrunch"
+  ],
+  "narration": "AI pendant does errands for $999 a month. The Verge reveals the update. It's the talk of the tech world. Friend's AI pendant now does errands monthly. According to The Verge, it's a major update. Viewers are loving the new functionality. The Verge says the AI pendant costs $999 a month. That's the new monthly subscription price. Many are surprised by the cost. TechCrunch reports the AI wearable now handles errands. It's changing how we view AI wearables. Tech fans are watching the trend closely. The AI pendant costs $999 monthly, does errands, and is from Friend's brand. These facts come from The Verge and TechCrunch reports. Stay tuned for more tech updates soon. Subscribe for more tech news daily.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "AI Pendant $999 Monthly",
+      "accent": "Monthly",
+      "voice": "AI pendant does errands for $999 a month. The Verge reveals the update. It's the talk of the tech world."
+    },
+    {
+      "type": "statement",
+      "headline": "Friend's AI pendant does errands monthly.",
+      "accent": "errands",
+      "voice": "Friend's AI pendant now does errands monthly. According to The Verge, it's a major update. Viewers are loving the new functionality."
+    },
+    {
+      "type": "stat",
+      "value": "$999 per month",
+      "label": "Monthly AI pendant cost",
+      "voice": "The Verge says the AI pendant costs $999 a month. That's the new monthly subscription price. Many are surprised by the cost."
+    },
+    {
+      "type": "statement",
+      "headline": "TechCrunch reports the AI wearable now handles errands.",
+      "accent": "TechCrunch",
+      "voice": "TechCrunch reports the AI wearable now handles errands. It's changing how we view AI wearables. Tech fans are watching the trend closely."
+    },
+    {
+      "type": "cards",
+      "heading": "AI Pendant Features",
+      "items": [
+        "AI pendant costs $999 monthly",
+        "AI pendant now does errands",
+        "Friend's AI pendant"
+      ],
+      "voice": "The AI pendant costs $999 monthly, does errands, and is from Friend's brand. These facts come from The Verge and TechCrunch reports. Stay tuned for more tech updates soon."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for more tech news daily."
+    }
+  ]
+}
