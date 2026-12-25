@@ -6,7 +6,8 @@ Oddyssey is a faceless English-language YouTube channel about strange and astoni
 - Daily short videos rotate through a curated list of wonder topics.
 - Weekly explainers use source text retrieved from Wikipedia and rotate through the same subject area.
 - Scripts are generated with factual constraints and checked against the supplied source text.
-- Video scenes use generated or procedural visuals; no third-party video clips are copied.
+- Video scenes use free-licensed Wikimedia Commons photos when available, with procedural backgrounds as a fallback; no third-party video clips are copied.
+- Paid image-generation APIs are not called by the default workflows.
 - Uploads are private by default.
 
 ## Public publishing
@@ -18,8 +19,5 @@ Leave it unset or set it to `false` to upload private videos. Set it explicitly 
 - `YT_CLIENT_ID`
 - `YT_CLIENT_SECRET`
 - `YT_REFRESH_TOKEN`
-
-Optional:
-- `POLLINATIONS_API_KEY` for generated scene images. Without it, the renderer uses procedural backgrounds.
 
 Never commit real API keys, OAuth tokens, or a `.env` file. Keep local secrets in environment variables or an ignored `.env` file.
