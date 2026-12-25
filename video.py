@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 OUT = "output"
-CHANNEL = os.environ.get("CHANNEL_NAME", "TREND PULSE DAILY")
+CHANNEL = os.environ.get("CHANNEL_NAME", "ODDYSSEY")
 W, H = 1080, 1920
 FPS = 30
 END_CARD = 2.5
@@ -676,7 +676,7 @@ def accent_match(word, accent):
 
 # ------------------------------------------------------------------ scenes
 
-DEFAULT_KICKER = {"hook": "BREAKING TECH", "stat": "BY THE NUMBERS", "cards": "KEY POINTS",
+DEFAULT_KICKER = {"hook": "ODDYSSEY DISCOVERY", "stat": "BY THE NUMBERS", "cards": "KEY POINTS",
                   "statement": "WHY IT MATTERS", "cta": ""}
 
 
@@ -700,7 +700,7 @@ def news_card_layer(T, title, icon):
     d.ellipse([x0 + 30, y0 + 28, x0 + 82, y0 + 80], fill=ORANGE)
     g = glyph("bolt", 30, (255, 255, 255))
     layer.paste(g, (x0 + 41, y0 + 39), g)
-    d.text((x0 + 98, y0 + 54), "Trend Pulse Daily", font=font(30), fill=fgc, anchor="lm")
+    d.text((x0 + 98, y0 + 54), "Oddyssey", font=font(30), fill=fgc, anchor="lm")
     d.text((x0 + cw - 32, y0 + 54), "now", font=font(26), fill=(150, 140, 134), anchor="rm")
     # image area
     ix0, iy0, ix1, iy1 = x0 + 30, y0 + 102, x0 + cw - 30, y0 + 252
@@ -903,7 +903,7 @@ def scene_cards(im, d, sc, T, lt, dur):
 
 
 def scene_cta(im, d, sc, T, lt, dur):
-    size, lines = fit_text(sc.get("headline", "Follow for daily tech news"), 900, 3, [124, 110, 96])
+    size, lines = fit_text(sc.get("headline", "Follow Oddyssey for more wonders"), 900, 3, [124, 110, 96])
     for i, ln in enumerate(lines):
         p = e_back((lt - 0.1 * i) / 0.5)
         d.text((W / 2, 500 + i * size * 1.2), ln, font=font(size * clamp(0.5 + 0.5 * p, 0.5, 1.1)),
@@ -1154,7 +1154,7 @@ def term_statement(im, d, sc, T, lt, dur):
 
 def term_hook(im, d, sc, T, lt, dur):
     kicker(im, d, sc.get("kicker", DEFAULT_KICKER["hook"]), T, lt, 190)
-    term_scene(im, d, sc, T, lt, "run breaking --tech", [sc.get("headline", "")], sc.get("accent"), "news.sh",
+    term_scene(im, d, sc, T, lt, "explore oddity --now", [sc.get("headline", "")], sc.get("accent"), "news.sh",
                [76, 68, 60, 54, 48])
 
 
@@ -1215,14 +1215,14 @@ def fetch_ai_image(prompt, path, seed):
 
 
 VISUAL_SUBJECTS = [
-    (r"phone|iphone|android|pixel|galaxy|quick share|smartphone|ios", "a modern smartphone"),
-    (r"laptop|macbook|windows|notebook|chromebook", "a sleek laptop on a desk"),
-    (r"chip|nvidia|gpu|cpu|processor|semiconductor|ryzen|rtx", "a glowing microchip close-up"),
-    (r"\bai\b|openai|chatgpt|gemini|claude|robot|neural|model", "an abstract glowing neural network of light"),
-    (r"tesla|\bcar\b|\bev\b|electric vehicle|drone", "a futuristic electric car"),
-    (r"game|xbox|playstation|nintendo|steam", "a game console and controller"),
-    (r"watch|airpods|headphone|earbud|wearable", "a smartwatch and wireless earbuds"),
-    (r"satellite|space|rocket|starlink", "a satellite orbiting earth"),
+    (r"deep.?sea|ocean|anglerfish|jellyfish|shark|whale|underwater", "an eerie deep ocean scene with a rare bioluminescent sea creature"),
+    (r"axolotl|regenerat|body|human|cell|organ", "a detailed scientific macro view of living cells and tissue regeneration"),
+    (r"planet|space|star|sun|metal rain|astronom", "a dramatic distant planet in deep space with unusual atmospheric clouds"),
+    (r"earth|rotation|gravity|orbit", "planet Earth viewed from space with luminous atmospheric edges"),
+    (r"animal|creature|species|wildlife|nature", "an extraordinary rare animal in its natural habitat"),
+    (r"building|architecture|structure", "an unusual architectural structure in a dramatic natural setting"),
+    (r"weather|lightning|storm|aurora|phenomen", "a spectacular rare natural phenomenon in a cinematic landscape"),
+    (r"record|extreme|mountain|desert|ice|volcano", "an extreme natural landscape with dramatic scale and atmosphere"),
 ]
 
 
@@ -1232,7 +1232,7 @@ def visual_subject(data):
     for pat, subj in VISUAL_SUBJECTS:
         if re.search(pat, text):
             return subj
-    return "futuristic technology devices glowing in a dark studio"
+    return "a mysterious natural wonder in a cinematic dark environment"
 
 
 def attach_images(scenes, data, seed):
@@ -1272,10 +1272,8 @@ def attach_images(scenes, data, seed):
 
 # ------------------------------------------------------------------ real product photos (Wikimedia Commons, free licences only)
 
-COMMONS_PRODUCTS = ["iphone", "ipad", "macbook", "imac", "airpods", "apple watch", "vision pro", "pixel", "galaxy",
-                    "playstation", "xbox", "nintendo switch", "steam deck", "geforce", "rtx", "ryzen", "surface",
-                    "kindle", "starlink", "cybertruck", "tesla model"]
-COMMONS_UA = {"User-Agent": "TrendPulseDailyBot/1.0 (https://github.com/kahe1374/yt-agent; news video background)"}
+COMMONS_PRODUCTS = ["deep-sea fish", "axolotl", "underwater diving", "earth rotation", "WASP-76b", "unusual buildings", "natural phenomenon", "volcano", "aurora", "jellyfish", "anglerfish", "ocean"]
+COMMONS_UA = {"User-Agent": "OddysseyBot/1.0 (https://github.com/kahe1374/yt-agent; wonder video background)"}
 
 
 def commons_license_ok(meta):
@@ -1723,7 +1721,7 @@ def fallback_scenes(data):
         if i == 0:
             scenes.append({"type": "hook", "headline": data.get("title", short)[:60], "voice": s})
         elif i == len(sents) - 1:
-            scenes.append({"type": "cta", "headline": "Follow for daily tech news", "voice": s})
+            scenes.append({"type": "cta", "headline": "Follow Oddyssey for more wonders", "voice": s})
         else:
             m = re.search(r"[$€£]?\d[\d,\.]*\s?(%|percent|million|billion|GB|TB|inch|days|hours)?", s)
             if m and len(m.group(0).strip()) >= 2 and i % 2 == 0:

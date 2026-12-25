@@ -10,7 +10,6 @@ import edge_tts
 import feedparser
 import requests
 
-NEWS_URL = "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"
 MODELS = [m.strip() for m in (os.environ.get("MODELS") or "google/gemma-4-26b-a4b-it:free,google/gemma-4-31b-it:free,openrouter/free"
 ).split(",") if m.strip()]
 EXTRA_MODELS = ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen3-235b-a22b:free", "deepseek/deepseek-chat-v3.1:free"]
@@ -25,58 +24,79 @@ print("narrator:", VOICE, "rate:", RATE)
 OUT = "output"
 # Focus on a narrower niche: prefer stories mentioning these words (set NICHE_KEYWORDS to change; empty = any story)
 NICHE_KEYWORDS = [k.strip().lower() for k in (os.environ.get("NICHE_KEYWORDS") or
-    "ai,openai,chatgpt,gemini,claude,nvidia,apple,iphone,macbook,google,android,pixel,samsung,microsoft,windows,meta,tesla").split(",") if k.strip()]
+    "ocean,deep sea,animal,axolotl,regeneration,planet,space,earth,rotation,body,nature,wonder,phenomenon").split(",") if k.strip()]
 SCENE_TYPES = {"hook", "stat", "cards", "statement", "cta"}
 
-SYSTEM_PROMPT = """You write short vertical videos for a faceless English YouTube channel about technology news.
-You get a numbered list of today's tech headlines (with short snippets). One story is marked FOCUS. Make the video about the FOCUS story only. Other headlines may be used only as background if they are clearly about the same story.
-
+SYSTEM_PROMPT = """You write short vertical videos for a faceless English YouTube channel called Oddyssey about astonishing oddities in nature, science, space, and the human body.
+You receive one curiosity topic and a factual source excerpt. Explain the topic in a clear, surprising, entertaining way.
 STRICT RULES
-- Use ONLY facts that appear in the provided headlines and snippets. Never add analysis, predictions, causes, numbers, dates, prices or quotes that are not in the text.
-- Attribute claims to the source when you can ("according to The Verge", "Ars Technica reports").
-- If the text is thin, keep the video shorter and stay vague rather than inventing details.
-- Plain ASCII English only. No emojis, no markdown, no hashtags.
-
-STYLE (what works on YouTube Shorts)
-- Title: phrase it like something people search for or ask, with the product/company name first, e.g. "Is Apple Killing Touch-Screen MacBooks?" or "Google Pixel Update: What Changed?". Max 70 characters. Never invent a claim in the title; it must be supported by the text.
-- First spoken sentence: max 10 words, creates curiosity or states the surprising fact, and does NOT give away the full answer. No greetings, no channel name, no "welcome", no "today we".
-- Keep the whole story moving: one new fact or idea every sentence. No filler, no repeating the headline.
-- Description: first line is a one-sentence summary, second line "Source: <outlet name>", third line says this is a short news summary.
-
-OUTPUT: one valid JSON object, nothing else, no code fences:
+- Every factual claim, number, date, name and explanation must be supported by the provided source. Never invent details.
+- If the source does not support a detail, leave it out. Do not exaggerate mysteries.
+- Plain ASCII English only. No emojis, markdown, or hashtags.
+- Do not mention Wikipedia or the source in the narration.
+- Distinguish established facts from hypotheses and unanswered questions.
+STYLE
+- Make the title curiosity-driven, specific, and accurate. Maximum 70 characters.
+- First spoken sentence: no more than 10 words; create curiosity without revealing the whole answer.
+- Use simple conversational English and short sentences. No filler.
+- Description: 2-3 short lines explaining the wonder, then a concise source credit.
+OUTPUT: one valid JSON object, nothing else:
 {
-  "title": "catchy YouTube title, max 70 characters",
-  "description": "2-3 short lines for the YouTube description, mention the source",
+  "title": "curiosity-driven YouTube title, max 70 characters",
+  "description": "2-3 short lines, including a source credit",
   "keywords": ["3 to 5 short topic words"],
-  "tags": ["5 to 8 tags"],
+  "tags": ["5 to 8 relevant tags"],
   "scenes": [
-    {"type":"hook","headline":"3-6 word punchy headline","accent":"one word taken from the headline","voice":"the spoken sentence(s)"},
-    {"type":"stat","value":"a number from the text, e.g. $2,000 or 12 million","label":"max 8 words saying what the number is","voice":"spoken sentence(s)"},
-    {"type":"cards","heading":"max 5 words","items":["fact 1 (max 9 words)","fact 2","fact 3"],"voice":"spoken sentence(s)"},
-    {"type":"statement","headline":"a complete grammatical sentence of 5-9 words, readable on its own (never a fragment like \"Weigh Upgrade Needs\")","accent":"one word from the headline","voice":"spoken sentence(s)"},
-    {"type":"cta","headline":"Follow for daily tech news","voice":"one short outro sentence, max 12 words, asks the viewer to subscribe"}
+    {"type":"hook","headline":"3-6 word curiosity hook","accent":"one word from the headline","voice":"spoken sentence(s)"},
+    {"type":"stat","value":"a number that appears in the source","label":"max 8 words explaining the number","voice":"spoken sentence(s)"},
+    {"type":"cards","heading":"max 5 words","items":["fact 1","fact 2","fact 3"],"voice":"spoken sentence(s)"},
+    {"type":"statement","headline":"a complete grammatical sentence","accent":"one word from the headline","voice":"spoken sentence(s)"},
+    {"type":"cta","headline":"Follow Oddyssey for more wonders","voice":"one short outro sentence asking viewers to subscribe"}
   ]
 }
-
 SCENE PLAN
-- 6 to 8 scenes. First scene is type hook, last scene is type cta.
-- Use a stat scene ONLY if the source text contains a real number or amount. Otherwise do not use stat.
-- Use at most one cards scene, with exactly 3 items, all facts from the text.
-- Fill the rest with statement scenes.
-- The "voice" of all scenes together is the full narration: 100 to 140 words (about 40 to 55 seconds), conversational, strong hook in the first sentence, simple words, short sentences.
-- The on-screen text (headline/label/items) must match what the voice says in that scene."""
+- 6 to 8 scenes. First scene is hook, last scene is cta.
+- Use a stat scene only if the source contains a meaningful number. Otherwise omit it.
+- Use at most one cards scene with exactly 3 source-supported facts.
+- The combined narration should be 100 to 140 words, about 40 to 55 seconds.
+- Every on-screen statement must match its spoken narration.
+- End with a natural invitation to follow Oddyssey for more strange discoveries."""
 
+
+WONDER_TOPICS = [
+    ("Why Don't We Feel Earth's Rotation?", "Rotation of the Earth"),
+    ("The Strangest Creatures in the Deep Ocean", "Deep-sea fish"),
+    ("Can Humans Breathe Underwater?", "Underwater diving"),
+    ("The Human Body's Strange Regeneration Powers", "Regeneration (biology)"),
+    ("Planets Where It Rains Metal", "WASP-76b"),
+    ("The World's Strangest Buildings", "List of unusual buildings and structures"),
+    ("Natural Phenomena Scientists Still Study", "Unexplained phenomena"),
+    ("Nature's Most Extraordinary Records", "Extreme points of Earth"),
+    ("The Animal That Can Regrow Its Body", "Axolotl"),
+    ("What If the Sun Disappeared for One Hour?", "Sun"),
+]
 
 def get_news(limit=8):
-    feed = feedparser.parse(NEWS_URL)
-    items = []
-    for e in feed.entries[:limit]:
-        summary = re.sub(r"<[^>]+>", " ", e.get("summary", ""))
-        summary = re.sub(r"\s+", " ", summary).strip()
-        items.append((e.title, e.get("source", {}).get("title", ""), summary[:220]))
-    if not items:
-        raise RuntimeError("no news from RSS")
-    return items
+    """Select one rotating wonder and retrieve its factual source text."""
+    day = datetime.date.today().toordinal()
+    title, page = WONDER_TOPICS[day % len(WONDER_TOPICS)]
+    response = requests.get(
+        "https://en.wikipedia.org/w/api.php",
+        params={"action": "query", "format": "json", "prop": "extracts",
+                "explaintext": 1, "redirects": 1, "titles": page},
+        headers={"User-Agent": "OddysseyBot/1.0 (educational video source)"},
+        timeout=40,
+    )
+    response.raise_for_status()
+    pages = (response.json().get("query") or {}).get("pages") or {}
+    article = next(iter(pages.values()), {})
+    source = re.sub(r"\s+", " ", article.get("extract", "")).strip()
+    if len(source) < 1200:
+        raise RuntimeError(f"source text too short for wonder: {page}")
+    source = source[:12000]
+    print("wonder:", title, "| source:", article.get("title", page))
+    return [(title, "Wikipedia", source)]
+
 
 
 def news_prompt(items):
@@ -142,8 +162,8 @@ def validate(data, source_text):
         clean[0]["type"] = "hook"
         clean[0].setdefault("headline", normalize(data.get("title", ""))[:50])
     if clean[-1]["type"] != "cta":
-        clean.append({"type": "cta", "headline": "Follow for daily tech news",
-                      "voice": "Follow for more daily tech news."})
+        clean.append({"type": "cta", "headline": "Follow Oddyssey for more wonders",
+                      "voice": "Follow Oddyssey for more strange discoveries."})
     narration = " ".join(s["voice"] for s in clean)
     if len(narration) < 400 or len(narration) > 1600:
         raise ValueError(f"narration length {len(narration)}")
@@ -189,7 +209,7 @@ def fallback_script(items, focus):
     accent = re.sub(r"\W", "", accent)
     others = [_clean(i[0]) for k, i in enumerate(items) if k != focus][:3]
     scenes = [{"type": "hook", "headline": head, "accent": accent,
-               "voice": f"Here is a tech story you should know about today. {t0}."}]
+               "voice": f"Here is a strange discovery worth knowing. {t0}."}]
     s1 = _clean(summ) or t0
     scenes.append({"type": "statement", "headline": " ".join(s1.split()[:9]).rstrip(".,"),
                    "accent": re.sub(r"\W", "", max(s1.split()[:9], key=len, default="")),
@@ -198,12 +218,12 @@ def fallback_script(items, focus):
         w = o.split()
         scenes.append({"type": "statement", "headline": " ".join(w[:9]),
                        "accent": re.sub(r"\W", "", max(w[:9], key=len, default="")),
-                       "voice": f"Also in the news today. {o}."})
-    scenes.append({"type": "cta", "headline": "Follow for daily tech news",
-                   "voice": "Follow Trend Pulse Daily for tech news every day."})
+                       "voice": f"Another strange detail. {o}."})
+    scenes.append({"type": "cta", "headline": "Follow Oddyssey for more wonders",
+                   "voice": "Follow Oddyssey for more strange discoveries."})
     narration = " ".join(s["voice"] for s in scenes)
-    return {"title": t0[:90] or "Today in tech", "description": f"Today's tech headlines. Source: {src}.",
-            "keywords": [accent] if accent else [], "tags": ["tech news", "technology", "shorts"],
+    return {"title": t0[:90] or "A strange discovery", "description": f"Discover this wonder. Source: {src}.",
+            "keywords": [accent] if accent else [], "tags": ["odd facts", "strange nature", "science wonders", "shorts"],
             "narration": narration, "scenes": scenes}
 
 
@@ -236,10 +256,7 @@ def write_script(news_text, source_text, items=None, focus=0):
             last = ex
             print(f"attempt {attempt + 1} failed ({model}): {ex}")
             time.sleep(4)
-    if items:
-        print("all models failed; using rule-based fallback script:", last)
-        return fallback_script(items, focus)
-    raise RuntimeError(f"script generation failed: {last}")
+    raise RuntimeError(f"script generation failed; no unreviewed fallback will be published: {last}")
 
 
 async def make_audio(text, path):
@@ -250,9 +267,9 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     items = get_news()
     news_text, focus_title = news_prompt(items)
-    focus_idx = [i[0] for i in items].index(focus_title)
+    focus_idx = 0
     print("focus:", focus_title)
-    source_text = " ".join(f"{t} {s} {m}" for t, s, m in items)
+    source_text = items[0][2]
     data = write_script(news_text, source_text, items, focus_idx)
     with open(f"{OUT}/script.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

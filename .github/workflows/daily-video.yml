@@ -1,4 +1,4 @@
-name: Daily Tech Video
+name: Daily Oddyssey Wonder
 
 on:
   schedule:
@@ -36,14 +36,18 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
+      - name: Validate Python syntax
+        run: python -m compileall -q .
+
       - name: Write script and narration
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CHANNEL_NAME: Oddyssey
         run: python main.py
 
       - name: Render video
         env:
-          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          CHANNEL_NAME: Oddyssey
         run: python video.py
 
       - uses: actions/upload-artifact@v4
@@ -56,7 +60,8 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          PRIVACY: public
+          PUBLISH_PUBLIC: ${{ vars.PUBLISH_PUBLIC || 'false' }}
+          CHANNEL_NAME: Oddyssey
         run: python upload.py
 
       - name: Archive script for the weekly recap

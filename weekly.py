@@ -1,4 +1,4 @@
-"""Weekly long-form video: ONE technology explained for beginners (landscape 1920x1080, ~4-6 min).
+"""Weekly long-form video: one strange wonder explained for curious viewers (landscape 1920x1080, ~4-6 min).
 
 Run by .github/workflows/weekly-video.yml. Needs OPENROUTER_API_KEY and internet (Wikipedia is the fact source).
 Topic = the technology most related to this week's daily stories (archive/*.json), never one used recently
@@ -26,71 +26,57 @@ ARCHIVE = "archive"
 TOPICS_FILE = f"{ARCHIVE}/weekly_topics.json"
 W, H, FPS = 1920, 1080, 30
 PAD = 0.6  # seconds of silence after every spoken segment
-CHANNEL = os.environ.get("CHANNEL_NAME", "TREND PULSE DAILY")
-WIKI_UA = {"User-Agent": "TrendPulseDailyBot/1.0 (https://github.com/kahe1374/yt-agent; explainer source)"}
+CHANNEL = os.environ.get("CHANNEL_NAME", "ODDYSSEY")
+WIKI_UA = {"User-Agent": "OddysseyBot/1.0 (https://github.com/kahe1374/yt-agent; explainer source)"}
 
 PALETTES = [((10, 22, 48), (0, 150, 255)), ((26, 12, 44), (255, 94, 98)), ((8, 36, 36), (30, 214, 160)),
             ((38, 20, 10), (255, 176, 32)), ((16, 16, 44), (140, 110, 255)), ((10, 30, 54), (34, 211, 238))]
 
 # id, video topic, Wikipedia page, regex of words that make it relevant to the week's news
 TOPICS = [
-    ("llm", "Large Language Models", "Large language model", r"chatgpt|openai|gemini|claude|llm|language model|chatbot|copilot"),
-    ("imagegen", "AI Image Generation", "Text-to-image model", r"image generat|midjourney|dall-e|sora|video generat|diffusion"),
-    ("ml", "Machine Learning", "Machine learning", r"\bai\b|artificial intelligence|machine learning|neural|model"),
-    ("foldable", "Foldable Phones", "Foldable smartphone", r"foldable|galaxy z|fold|flip"),
-    ("wireless_charging", "Wireless Charging", "Wireless power transfer", r"wireless charg|qi2|magsafe|charging pad"),
-    ("nfc", "NFC and Tap to Pay", "Near-field communication", r"\bnfc\b|tap to pay|contactless|apple pay|google wallet"),
-    ("chips", "How Computer Chips Are Made", "Semiconductor device fabrication", r"chip|tsmc|foundry|semiconductor|fab\b|wafer"),
-    ("gpu", "GPUs", "Graphics processing unit", r"gpu|nvidia|geforce|rtx|graphics card|radeon"),
-    ("5g", "5G", "5G", r"\b5g\b|\b6g\b|spectrum|carrier|cellular|verizon|t-mobile"),
-    ("starlink", "Satellite Internet", "Starlink", r"starlink|satellite internet|spacex|leo satellite"),
-    ("wifi", "Wi-Fi", "Wi-Fi", r"wi-fi|wifi|router|mesh network"),
-    ("bluetooth", "Bluetooth", "Bluetooth", r"bluetooth|airpods|earbuds|wireless headphone"),
-    ("usbc", "USB-C", "USB-C", r"usb-c|usb c|thunderbolt|usb4|charging port|lightning port"),
-    ("liion", "Lithium-Ion Batteries", "Lithium-ion battery", r"battery|lithium|ev range|power bank"),
-    ("solidstate", "Solid-State Batteries", "Solid-state battery", r"solid-state|solid state battery"),
-    ("selfdriving", "Self-Driving Cars", "Self-driving car", r"self-driving|autonomous|waymo|robotaxi|\bfsd\b|autopilot"),
-    ("mfa", "Two-Factor Authentication", "Multi-factor authentication", r"2fa|passkey|password|authentication|account takeover|login"),
-    ("e2ee", "End-to-End Encryption", "End-to-end encryption", r"encrypt|whatsapp|signal app|privacy|e2e"),
-    ("blockchain", "Blockchain", "Blockchain", r"blockchain|crypto|bitcoin|ethereum"),
-    ("quantum", "Quantum Computing", "Quantum computing", r"quantum|qubit"),
-    ("ar", "Augmented Reality", "Augmented reality", r"augmented reality|smart glasses|ar glasses|vision pro|hololens"),
-    ("vr", "Virtual Reality", "Virtual reality", r"\bvr\b|virtual reality|quest 3|headset"),
-    ("cloud", "Cloud Computing", "Cloud computing", r"cloud|aws|azure|data center|datacenter"),
-    ("oled", "OLED Screens", "OLED", r"oled|amoled|display|screen panel|refresh rate"),
-    ("face", "Facial Recognition", "Facial recognition system", r"face id|facial recognition|face unlock"),
-    ("opensource", "Open-Source Software", "Open-source software", r"open source|open-source|linux|github"),
+    ("rotation", "Why We Do Not Feel Earth's Rotation", "Rotation of the Earth", r"(?!)"),
+    ("deepsea", "Strange Creatures of the Deep Ocean", "Deep-sea fish", r"$^"),
+    ("underwater", "Can Humans Breathe Underwater?", "Underwater diving", r"$^"),
+    ("regeneration", "The Human Body's Regeneration Powers", "Regeneration (biology)", r"$^"),
+    ("metalrain", "The Planet Where It Rains Metal", "WASP-76b", r"$^"),
+    ("buildings", "The World's Most Unusual Buildings", "List of unusual buildings and structures", r"$^"),
+    ("mysteries", "Natural Phenomena We Still Study", "Unexplained phenomena", r"$^"),
+    ("records", "Nature's Most Extreme Places", "Extreme points of Earth", r"$^"),
+    ("axolotl", "The Animal That Can Regrow Its Body", "Axolotl", r"$^"),
+    ("sun", "What If the Sun Vanished for an Hour?", "Sun", r"$^"),
 ]
 
-SYSTEM_PROMPT = """You write the script for a 4 to 6 minute YouTube explainer video for beginners on a faceless English channel about technology.
-You get one TOPIC, a SOURCE text (from Wikipedia), and optionally a few NEWS HEADLINES the channel covered this week.
+SYSTEM_PROMPT = """You write a 4 to 6 minute YouTube explainer for a faceless English channel called Oddyssey.
+The channel explores strange and astonishing subjects in nature, science, space, and the human body.
+You receive one TOPIC and a SOURCE text. Turn it into an accurate, engaging beginner-friendly discovery.
 
 STRICT RULES
-- Every factual claim, number, date, name and definition must come from the SOURCE text. Never add facts, figures or dates from your own memory.
-- You MAY use simple everyday analogies to help understanding ("think of it like..."), but never put numbers or facts inside an analogy.
-- If the SOURCE does not cover something, leave it out. Do not guess.
-- Beginner level: short sentences, simple words, define every technical term the first time you use it.
-- Plain ASCII English only. No emojis, no markdown, no hashtags.
-- Do not mention Wikipedia or the SOURCE in the narration.
-- NEWS HEADLINES may be mentioned in the intro only (at most one, using its meaning exactly as given). Never invent news.
+- Every factual claim, number, date, name and definition must come from the SOURCE text. Never invent facts.
+- Do not exaggerate mysteries or claim there is no explanation when evidence exists.
+- Distinguish established facts from hypotheses and unanswered questions.
+- You may use simple everyday analogies, but do not add factual claims through them.
+- Use plain ASCII English only. No emojis, markdown, or hashtags.
+- Do not mention Wikipedia or the source in narration.
 
 STRUCTURE
-- Sections go in a logical order for a beginner: what it is, why it matters, how it works (can be 2 sections), where you see it / what it is used for, limits or challenges (only if in the SOURCE).
-- 5 or 6 sections. Each narration 80 to 120 words. Each section has exactly 3 points (short facts, max 10 words each) that match what the narration says.
+- 5 or 6 logical sections, each narration 80 to 120 words.
+- Each section has exactly 3 short source-supported points.
+- Intro is a strong curiosity hook; outro invites viewers to follow Oddyssey for another strange discovery.
+- Titles should be specific, intriguing, and accurate.
 
-VISUAL: 8 to 16 words describing ONE physical object or real-world scene that fits the narration, for example 'a close-up of a shiny battery cell on a workbench'. No text, letters, numbers, logos or brand names, no people's faces, and do not use the topic name.
+VISUAL: 8 to 16 words describing one photorealistic natural, scientific, astronomical, animal, or human-body scene that fits the narration. No text, letters, numbers, logos, brand names, or identifiable people's faces.
 
-OUTPUT: one valid JSON object, nothing else, no code fences:
+OUTPUT: one valid JSON object, nothing else:
 {
-  "title": "YouTube title, max 80 characters, like 'How Solid-State Batteries Work (Explained Simply)'",
-  "description": "2 short lines saying what the viewer will learn",
-  "tags": ["6 to 10 tags"],
+  "title": "curiosity-driven YouTube title, max 80 characters",
+  "description": "2 short lines saying what the viewer will discover",
+  "tags": ["6 to 10 relevant tags"],
   "intro_visual": "VISUAL idea for the intro background",
-  "intro": "35 to 50 words: a hook question or surprising fact from the SOURCE, then say what the video explains",
+  "intro": "35 to 50 words: a surprising hook supported by the source, then explain the discovery",
   "sections": [
     {"heading": "max 7 words", "points": ["fact 1", "fact 2", "fact 3"], "narration": "80 to 120 words", "visual": "VISUAL idea"}
   ],
-  "outro": "20 to 30 words: quick recap, ask the viewer to subscribe for a new tech story every day"
+  "outro": "20 to 30 words: quick recap and invitation to follow Oddyssey for more wonders"
 }"""
 
 
@@ -383,15 +369,15 @@ def draw_row(d, x, y, num, text, A, a, width, sizes=(44, 40, 36)):
 def draw_intro(d, seg, t, A):
     a = anim(t, 0.1, 0.8)
     xo = int((1 - a) * -60)
-    d.text((110 + xo, 280), "A BEGINNER'S GUIDE", font=_font(42), fill=col(A, a), anchor="lm")
+    d.text((110 + xo, 280), "ODDYSSEY DISCOVERY", font=_font(42), fill=col(A, a), anchor="lm")
     f, ls, s = fit(seg["title"], [170, 150, 130, 112, 96], 1000, 3)
     for j, ln in enumerate(ls):
         d.text((110 + xo, 340 + j * s * 1.12), ln, font=f, fill=col(WHITE, a), anchor="la")
     yb = 340 + len(ls) * s * 1.12 + 30
     d.rectangle([110, yb, 110 + 180 * a, yb + 8], fill=col(A, a))
-    d.text((110 + xo, yb + 60), "Explained simply, step by step", font=_font(46, False), fill=col(WHITE, a * 0.85),
+    d.text((110 + xo, yb + 60), "Strange facts, clearly explained", font=_font(46, False), fill=col(WHITE, a * 0.85),
            anchor="lm")
-    d.text((1160, 250), "IN THIS VIDEO", font=_font(40), fill=col(A, anim(t, 1.0)), anchor="lm")
+    d.text((1160, 250), "DISCOVER THIS", font=_font(40), fill=col(A, anim(t, 1.0)), anchor="lm")
     for k, h in enumerate(seg["agenda"][:7]):
         ak = anim(t, 1.6 + k * 0.55, 0.5)
         if ak > 0:
@@ -401,7 +387,7 @@ def draw_intro(d, seg, t, A):
 def draw_section(d, seg, t, dur, A):
     a = anim(t, 0.0, 0.55)
     xo = int((1 - a) * -50)
-    d.text((110 + xo, 290), f"PART {seg['i']} OF {seg['n']}", font=_font(40), fill=col(A, a), anchor="lm")
+    d.text((110 + xo, 290), f"DISCOVERY {seg['i']} OF {seg['n']}", font=_font(40), fill=col(A, a), anchor="lm")
     f, ls, s = fit(seg["heading"], [118, 104, 92, 80, 70], 820, 3)
     for j, ln in enumerate(ls):
         d.text((110 + xo, 350 + j * s * 1.12), ln, font=f, fill=col(WHITE, a), anchor="la")
@@ -425,7 +411,7 @@ def draw_section(d, seg, t, dur, A):
 def draw_outro(d, t, A):
     a = anim(t, 0.1, 0.6)
     d.text((RW / 2, 330), "Subscribe for a new", font=_font(110), fill=col(WHITE, a), anchor="mm")
-    d.text((RW / 2, 460), "tech story every day", font=_font(110), fill=col(A, a), anchor="mm")
+    d.text((RW / 2, 460), "strange wonder every week", font=_font(110), fill=col(A, a), anchor="mm")
     p = anim(t, 1.0, 0.5)
     y = 580 + (1 - p) * 60
     d.rounded_rectangle([RW / 2 - 330, y, RW / 2 + 330, y + 150], radius=60, fill=col((255, 40, 40), p))
@@ -436,7 +422,7 @@ def draw_segment(ov, seg, t, dur, gt):
     d = ImageDraw.Draw(ov)
     A = PALETTES[seg["pal"] % len(PALETTES)][1]
     d.text((96, 64), CHANNEL, font=_font(30), fill=col(WHITE, 0.75), anchor="lm")
-    d.text((RW - 96, 64), "TECH EXPLAINED", font=_font(30), fill=col(A), anchor="rm")
+    d.text((RW - 96, 64), "ODDITY EXPLAINED", font=_font(30), fill=col(A), anchor="rm")
     d.rectangle([0, RH - 8, RW * gt, RH], fill=col(A))
     if seg["kind"] == "intro":
         draw_intro(d, seg, t, A)
@@ -559,8 +545,8 @@ def build(plan, topic_name, wiki_title, tts_fn=tts):
     url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(wiki_title.replace(" ", "_"))
     desc = plan["description"] + "\n\nChapters:\n" + "\n".join(f"{fmt_ts(ts)} {lab[:60]}" for ts, lab in chapters)
     desc += f"\n\nSource: Wikipedia, \"{wiki_title}\" (CC BY-SA 4.0), {url}"
-    desc += "\n\nA beginner explainer from Trend Pulse Daily."
-    script = {"title": plan["title"], "description": desc, "tags": plan["tags"] + ["tech explained", "technology"],
+    desc += "\n\nA curious discovery from Oddyssey."
+    script = {"title": plan["title"], "description": desc, "tags": plan["tags"] + ["odd facts", "natural wonders", "science mysteries"],
               "plan": plan, "topic": topic_name}
     with open(f"{OUT}/script.json", "w", encoding="utf-8") as f:
         json.dump(script, f, ensure_ascii=False, indent=2)
