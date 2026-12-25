@@ -1272,8 +1272,8 @@ def attach_images(scenes, data, seed):
 
 # ------------------------------------------------------------------ real product photos (Wikimedia Commons, free licences only)
 
-COMMONS_PRODUCTS = []
-COMMONS_UA = {"User-Agent": "OddysseyBot/1.0 (https://github.com/kahe1374/yt-agent; news video background)"}
+COMMONS_PRODUCTS = ["deep-sea fish", "axolotl", "underwater diving", "earth rotation", "WASP-76b", "unusual buildings", "natural phenomenon", "volcano", "aurora", "jellyfish", "anglerfish", "ocean"]
+COMMONS_UA = {"User-Agent": "OddysseyBot/1.0 (https://github.com/kahe1374/yt-agent; wonder video background)"}
 
 
 def commons_license_ok(meta):
