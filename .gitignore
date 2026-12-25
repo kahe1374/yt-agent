@@ -1,0 +1,24 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated media and temporary assets
+output/
+output_weekly/
+*.mp3
+*.mp4
+*.wav
+*.jpg
+*.png
+
+# Downloaded fonts are fetched by the workflow
+fonts/*.ttf
