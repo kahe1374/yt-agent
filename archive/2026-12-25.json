@@ -1,0 +1,54 @@
+{
+  "title": "iPhone 20 Thinner Design",
+  "description": "iPhone 20 thinner with bigger battery and MagSafe redesign. Apple scaled back iPhone 20 Pro. Biggest 2027 bet beyond iPhones.",
+  "keywords": [
+    "iPhone",
+    "20",
+    "thinner",
+    "battery",
+    "MagSafe"
+  ],
+  "tags": [
+    "iPhone",
+    "20",
+    "design",
+    "Apple",
+    "2027"
+  ],
+  "narration": "iPhone 20 thinner design? Apple scaled back iPhone 20 Pro redesign. iPhone 20 has bigger battery. iPhone 20 may be thinner. Apple 2027 bet beyond iPhones. iPhone 20 has bigger battery. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner design. MagSafe redesigned iPhone 20. Apple 2027 bet beyond iPhones. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner with bigger battery. iPhone 20 may be thinner. iPhone 20 thinner design Apple scaled back iPhone 20 Pro Apple biggest 2027 bet beyond iPhones. iPhone 20 thinner profile. MagSafe redesigned iPhone 20. iPhone 20 2027 bet beyond new iPhones. Subscribe for daily tech updates.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "iPhone 20 Thinner Design",
+      "accent": "Thinner",
+      "voice": "iPhone 20 thinner design? Apple scaled back iPhone 20 Pro redesign. iPhone 20 has bigger battery. iPhone 20 may be thinner. Apple 2027 bet beyond iPhones."
+    },
+    {
+      "type": "statement",
+      "headline": "iPhone 20 Bigger Battery",
+      "accent": "bigger",
+      "voice": "iPhone 20 has bigger battery. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner design. MagSafe redesigned iPhone 20."
+    },
+    {
+      "type": "statement",
+      "headline": "Apple 2027 Bet",
+      "accent": "bet",
+      "voice": "Apple 2027 bet beyond iPhones. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner with bigger battery. iPhone 20 may be thinner."
+    },
+    {
+      "type": "cards",
+      "heading": "iPhone 20 Changes",
+      "items": [
+        "iPhone 20 thinner design",
+        "Apple scaled back iPhone 20 Pro",
+        "Apple biggest 2027 bet beyond iPhones"
+      ],
+      "voice": "iPhone 20 thinner design Apple scaled back iPhone 20 Pro Apple biggest 2027 bet beyond iPhones. iPhone 20 thinner profile. MagSafe redesigned iPhone 20. iPhone 20 2027 bet beyond new iPhones."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow for daily tech news",
+      "voice": "Subscribe for daily tech updates."
+    }
+  ]
+}
