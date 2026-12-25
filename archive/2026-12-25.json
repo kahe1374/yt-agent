@@ -1,53 +1,63 @@
 {
-  "title": "Kowloon Walled City: No Plan, No Government, No Sunlight",
-  "description": "Kowloon Walled City was an ungoverned, densely populated enclave with about 33,000 residents. It was demolished between 1993 and 1994, leaving a park. Source: provided excerpt.",
+  "title": "Kowloon Walled City: Built Without a Plan",
+  "description": "A lawless enclave became a vertical city. Its shocking density reshaped urban history. Based on documented history.",
   "keywords": [
-    "Kowloon Walled City",
-    "ungoverned enclave",
+    "kowloon",
+    "walled",
+    "city",
     "density",
-    "demolition",
-    "Hong Kong"
-  ],
-  "tags": [
-    "Kowloon Walled City",
-    "ungoverned enclave",
-    "density",
-    "demolition",
-    "Hong Kong",
-    "architecture",
     "history"
   ],
-  "narration": "A city with no plan? The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre. The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995. Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking. Follow Oddyssey for more strange discoveries.",
+  "tags": [
+    "kowloonwalledcity",
+    "urbanhistory",
+    "density",
+    "triads",
+    "architecture",
+    "cyberpunk",
+    "history",
+    "oddities"
+  ],
+  "narration": "What city grew without any blueprint or plan at all? A city grew without government control, rising from a forgotten fort into a truly vertical maze. Thirty-three thousand people lived in two point six hectares, creating extreme vertical density. Density hit one point two million per square kilometre, the highest on record, and a fourteen-story limit protected airport approaches. More than three thousand five hundred police raids removed over one point eight million grams of drugs from the triad-controlled enclave during the 1973 crackdown. Its architecture inspired entire cyberpunk genres and became a blueprint for dystopian worlds. Subscribe for more strange discoveries.",
   "scenes": [
     {
       "type": "hook",
-      "headline": "A City With No Plan",
+      "headline": "City Built Without a Plan",
       "accent": "Plan",
-      "voice": "A city with no plan?"
+      "voice": "What city grew without any blueprint or plan at all?"
     },
     {
       "type": "statement",
-      "headline": "The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre.",
-      "accent": "densely",
-      "voice": "The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre."
+      "headline": "A city grew without government control",
+      "accent": "control",
+      "voice": "A city grew without government control, rising from a forgotten fort into a truly vertical maze."
+    },
+    {
+      "type": "cards",
+      "heading": "Urban Density Facts",
+      "items": [
+        "33,000 residents in 2.6 hectares",
+        "1.2 million per square kilometre",
+        "14-story height limit for airport"
+      ],
+      "voice": "Thirty-three thousand people lived in two point six hectares, creating extreme vertical density. Density hit one point two million per square kilometre, the highest on record, and a fourteen-story limit protected airport approaches."
+    },
+    {
+      "type": "stat",
+      "value": "3,500",
+      "label": "police raids from 1973 to 1974",
+      "voice": "More than three thousand five hundred police raids removed over one point eight million grams of drugs from the triad-controlled enclave during the 1973 crackdown."
     },
     {
       "type": "statement",
-      "headline": "The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995.",
-      "accent": "demolished",
-      "voice": "The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995."
-    },
-    {
-      "type": "statement",
-      "headline": "Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking.",
-      "accent": "labyrinth",
-      "voice": "Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking."
+      "headline": "Its architecture inspired cyberpunk fiction",
+      "accent": "architecture",
+      "voice": "Its architecture inspired entire cyberpunk genres and became a blueprint for dystopian worlds."
     },
     {
       "type": "cta",
-      "headline": "Follow Oddyssey for more strange discoveries",
-      "accent": "Oddyssey",
-      "voice": "Follow Oddyssey for more strange discoveries."
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Subscribe for more strange discoveries."
     }
   ]
 }
