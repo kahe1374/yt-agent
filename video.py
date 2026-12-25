@@ -1908,4 +1908,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # the motion-graphics renderer is the default; RENDER_STYLE=classic uses the older layouts
+    if os.environ.get("RENDER_STYLE", "motion") == "motion":
+        import motion
+        motion.main()
+    else:
+        main()
