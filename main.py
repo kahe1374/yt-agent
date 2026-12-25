@@ -10,7 +10,6 @@ import edge_tts
 import feedparser
 import requests
 
-NEWS_URL = "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"
 MODELS = [m.strip() for m in (os.environ.get("MODELS") or "google/gemma-4-26b-a4b-it:free,google/gemma-4-31b-it:free,openrouter/free"
 ).split(",") if m.strip()]
 EXTRA_MODELS = ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen3-235b-a22b:free", "deepseek/deepseek-chat-v3.1:free"]
@@ -25,7 +24,7 @@ print("narrator:", VOICE, "rate:", RATE)
 OUT = "output"
 # Focus on a narrower niche: prefer stories mentioning these words (set NICHE_KEYWORDS to change; empty = any story)
 NICHE_KEYWORDS = [k.strip().lower() for k in (os.environ.get("NICHE_KEYWORDS") or
-    "ai,openai,chatgpt,gemini,claude,nvidia,apple,iphone,macbook,google,android,pixel,samsung,microsoft,windows,meta,tesla").split(",") if k.strip()]
+    "ocean,deep sea,animal,axolotl,regeneration,planet,space,earth,rotation,body,nature,wonder,phenomenon").split(",") if k.strip()]
 SCENE_TYPES = {"hook", "stat", "cards", "statement", "cta"}
 
 SYSTEM_PROMPT = """You write short vertical videos for a faceless English YouTube channel called Oddyssey about astonishing oddities in nature, science, space, and the human body.
