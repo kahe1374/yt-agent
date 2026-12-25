@@ -34,7 +34,7 @@ PALETTES = [((10, 22, 48), (0, 150, 255)), ((26, 12, 44), (255, 94, 98)), ((8, 3
 
 # id, video topic, Wikipedia page, regex of words that make it relevant to the week's news
 TOPICS = [
-    ("rotation", "Why We Do Not Feel Earth's Rotation", "Rotation of the Earth", r"$^"),
+    ("rotation", "Why We Do Not Feel Earth's Rotation", "Rotation of the Earth", r"(?!)"),
     ("deepsea", "Strange Creatures of the Deep Ocean", "Deep-sea fish", r"$^"),
     ("underwater", "Can Humans Breathe Underwater?", "Underwater diving", r"$^"),
     ("regeneration", "The Human Body's Regeneration Powers", "Regeneration (biology)", r"$^"),
