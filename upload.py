@@ -7,8 +7,9 @@ OUT = os.environ.get("OUT_DIR", "output")
 CLIENT_ID = os.environ["YT_CLIENT_ID"]
 CLIENT_SECRET = os.environ["YT_CLIENT_SECRET"]
 REFRESH_TOKEN = os.environ["YT_REFRESH_TOKEN"]
-PRIVACY = os.environ.get("PRIVACY", "private")
-CATEGORY_ID = "28"  # Science & Technology
+PUBLISH_PUBLIC = os.environ.get("PUBLISH_PUBLIC", "false").strip().lower() == "true"
+PRIVACY = "public" if PUBLISH_PUBLIC else "private"
+CATEGORY_ID = "27"  # Education
 
 
 def get_access_token():
