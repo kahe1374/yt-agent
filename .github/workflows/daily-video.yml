@@ -36,6 +36,9 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
+      - name: Validate Python syntax
+        run: python -m compileall -q .
+
       - name: Write script and narration
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -44,7 +47,6 @@ jobs:
 
       - name: Render video
         env:
-          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           CHANNEL_NAME: Oddyssey
         run: python video.py
 
