@@ -218,11 +218,11 @@ def fallback_script(items, focus):
         w = o.split()
         scenes.append({"type": "statement", "headline": " ".join(w[:9]),
                        "accent": re.sub(r"\W", "", max(w[:9], key=len, default="")),
-                       "voice": f"Also in the news today. {o}."})
+                       "voice": f"Another strange detail. {o}."})
     scenes.append({"type": "cta", "headline": "Follow Oddyssey for more wonders",
                    "voice": "Follow Oddyssey for more strange discoveries."})
     narration = " ".join(s["voice"] for s in scenes)
-    return {"title": t0[:90] or "A strange discovery", "description": f"Today's tech headlines. Source: {src}.",
+    return {"title": t0[:90] or "A strange discovery", "description": f"Discover this wonder. Source: {src}.",
             "keywords": [accent] if accent else [], "tags": ["odd facts", "strange nature", "science wonders", "shorts"],
             "narration": narration, "scenes": scenes}
 
