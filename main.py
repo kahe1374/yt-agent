@@ -7,7 +7,6 @@ import re
 import time
 
 import edge_tts
-import feedparser
 import requests
 
 MODELS = [m.strip() for m in (os.environ.get("MODELS") or "google/gemma-4-26b-a4b-it:free,google/gemma-4-31b-it:free,openrouter/free"
@@ -22,9 +21,6 @@ VOICE = os.environ.get("VOICE") or random.choice(VOICE_POOL)
 RATE = os.environ.get("RATE") or random.choice(RATE_POOL)
 print("narrator:", VOICE, "rate:", RATE)
 OUT = "output"
-# Focus on a narrower niche: prefer stories mentioning these words (set NICHE_KEYWORDS to change; empty = any story)
-NICHE_KEYWORDS = [k.strip().lower() for k in (os.environ.get("NICHE_KEYWORDS") or
-    "ocean,deep sea,animal,axolotl,regeneration,planet,space,earth,rotation,body,nature,wonder,phenomenon").split(",") if k.strip()]
 SCENE_TYPES = {"hook", "stat", "cards", "statement", "cta"}
 
 SYSTEM_PROMPT = """You write short vertical videos for a faceless English YouTube channel called Oddyssey about astonishing oddities in nature, science, space, and the human body.
@@ -76,7 +72,7 @@ WONDER_TOPICS = [
     ("What If the Sun Disappeared for One Hour?", "Sun"),
 ]
 
-def get_news(limit=8):
+def get_wonder():
     """Select one rotating wonder and retrieve its factual source text."""
     day = datetime.date.today().toordinal()
     title, page = WONDER_TOPICS[day % len(WONDER_TOPICS)]
@@ -99,17 +95,10 @@ def get_news(limit=8):
 
 
 
-def news_prompt(items):
-    n = min(6, len(items))
-    day = datetime.date.today().toordinal()
-    niche = [i for i, (t, _src, sm) in enumerate(items[:n])
-             if NICHE_KEYWORDS and any(re.search(r"\b" + re.escape(k) + r"\b", (t + " " + sm).lower()) for k in NICHE_KEYWORDS)]
-    focus = niche[day % len(niche)] if niche else day % n
-    lines = []
-    for i, (title, src, summ) in enumerate(items):
-        tag = "  <== FOCUS" if i == focus else ""
-        lines.append(f"{i + 1}. {title} ({src}) {summ}{tag}")
-    return "\n".join(lines), items[focus][0]
+def wonder_prompt(items):
+    """Prompt text for the daily wonder; the single source item is always the focus."""
+    lines = [f"1. {title} ({src}) {summ}  <== FOCUS" for title, src, summ in items]
+    return "\n".join(lines), items[0][0]
 
 
 def normalize(text):
@@ -265,12 +254,11 @@ async def make_audio(text, path):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    items = get_news()
-    news_text, focus_title = news_prompt(items)
-    focus_idx = 0
+    items = get_wonder()
+    news_text, focus_title = wonder_prompt(items)
     print("focus:", focus_title)
     source_text = items[0][2]
-    data = write_script(news_text, source_text, items, focus_idx)
+    data = write_script(news_text, source_text, items, 0)
     with open(f"{OUT}/script.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     asyncio.run(make_audio(data["narration"], f"{OUT}/narration.mp3"))
