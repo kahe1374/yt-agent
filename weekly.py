@@ -1,8 +1,8 @@
 """Weekly long-form video: one strange wonder explained for curious viewers (landscape 1920x1080, ~4-6 min).
 
 Run by .github/workflows/weekly-video.yml. Needs OPENROUTER_API_KEY and internet (Wikipedia is the fact source).
-Topic = the technology most related to this week's daily stories (archive/*.json), never one used recently
-(archive/weekly_topics.json). If no source text can be fetched or the AI output fails validation, nothing is
+Topic = rotates through TOPICS by ISO week, skipping topics used recently (archive/weekly_topics.json). Relevance
+patterns in TOPICS are currently disabled. If no source text can be fetched or the AI output fails validation, nothing is
 published that week (made=false) instead of publishing unchecked facts.
 """
 import asyncio
