@@ -1,54 +1,53 @@
 {
-  "title": "iPhone 20 Thinner Design",
-  "description": "iPhone 20 thinner with bigger battery and MagSafe redesign. Apple scaled back iPhone 20 Pro. Biggest 2027 bet beyond iPhones.",
+  "title": "Kowloon Walled City: No Plan, No Government, No Sunlight",
+  "description": "Kowloon Walled City was an ungoverned, densely populated enclave with about 33,000 residents. It was demolished between 1993 and 1994, leaving a park. Source: provided excerpt.",
   "keywords": [
-    "iPhone",
-    "20",
-    "thinner",
-    "battery",
-    "MagSafe"
+    "Kowloon Walled City",
+    "ungoverned enclave",
+    "density",
+    "demolition",
+    "Hong Kong"
   ],
   "tags": [
-    "iPhone",
-    "20",
-    "design",
-    "Apple",
-    "2027"
+    "Kowloon Walled City",
+    "ungoverned enclave",
+    "density",
+    "demolition",
+    "Hong Kong",
+    "architecture",
+    "history"
   ],
-  "narration": "iPhone 20 thinner design? Apple scaled back iPhone 20 Pro redesign. iPhone 20 has bigger battery. iPhone 20 may be thinner. Apple 2027 bet beyond iPhones. iPhone 20 has bigger battery. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner design. MagSafe redesigned iPhone 20. Apple 2027 bet beyond iPhones. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner with bigger battery. iPhone 20 may be thinner. iPhone 20 thinner design Apple scaled back iPhone 20 Pro Apple biggest 2027 bet beyond iPhones. iPhone 20 thinner profile. MagSafe redesigned iPhone 20. iPhone 20 2027 bet beyond new iPhones. Subscribe for daily tech updates.",
+  "narration": "A city with no plan? The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre. The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995. Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking. Follow Oddyssey for more strange discoveries.",
   "scenes": [
     {
       "type": "hook",
-      "headline": "iPhone 20 Thinner Design",
-      "accent": "Thinner",
-      "voice": "iPhone 20 thinner design? Apple scaled back iPhone 20 Pro redesign. iPhone 20 has bigger battery. iPhone 20 may be thinner. Apple 2027 bet beyond iPhones."
+      "headline": "A City With No Plan",
+      "accent": "Plan",
+      "voice": "A city with no plan?"
     },
     {
       "type": "statement",
-      "headline": "iPhone 20 Bigger Battery",
-      "accent": "bigger",
-      "voice": "iPhone 20 has bigger battery. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner design. MagSafe redesigned iPhone 20."
+      "headline": "The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre.",
+      "accent": "densely",
+      "voice": "The Kowloon Walled City was an ungoverned and densely populated enclave within Hong Kong, and its population swelled after World War II to about 33,000 residents within 2.6 hectares, making it one of the most densely populated places on Earth at about 1.2 million inhabitants per square kilometre."
     },
     {
       "type": "statement",
-      "headline": "Apple 2027 Bet",
-      "accent": "bet",
-      "voice": "Apple 2027 bet beyond iPhones. Apple biggest 2027 bet isn't just new iPhones. iPhone 20 thinner with bigger battery. iPhone 20 may be thinner."
+      "headline": "The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995.",
+      "accent": "demolished",
+      "voice": "The city was demolished between 1993 and 1994 after the British and Chinese governments agreed in 1984, and the Kowloon Walled City Park was built in its place and opened in December 1995."
     },
     {
-      "type": "cards",
-      "heading": "iPhone 20 Changes",
-      "items": [
-        "iPhone 20 thinner design",
-        "Apple scaled back iPhone 20 Pro",
-        "Apple biggest 2027 bet beyond iPhones"
-      ],
-      "voice": "iPhone 20 thinner design Apple scaled back iPhone 20 Pro Apple biggest 2027 bet beyond iPhones. iPhone 20 thinner profile. MagSafe redesigned iPhone 20. iPhone 20 2027 bet beyond new iPhones."
+      "type": "statement",
+      "headline": "Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking.",
+      "accent": "labyrinth",
+      "voice": "Unregulated construction from the 1960s onward created a labyrinth of interconnected high-rise buildings without architectural or engineering oversight, and from the 1950s to the 1970s the city was effectively controlled by local triads, becoming a haven for prostitution, gambling, and drug trafficking."
     },
     {
       "type": "cta",
-      "headline": "Follow for daily tech news",
-      "voice": "Subscribe for daily tech updates."
+      "headline": "Follow Oddyssey for more strange discoveries",
+      "accent": "Oddyssey",
+      "voice": "Follow Oddyssey for more strange discoveries."
     }
   ]
 }
