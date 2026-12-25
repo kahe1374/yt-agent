@@ -65,7 +65,7 @@ WONDER_TOPICS = [
     ("Can Humans Breathe Underwater?", "Underwater diving"),
     ("The Human Body's Strange Regeneration Powers", "Regeneration (biology)"),
     ("Planets Where It Rains Metal", "WASP-76b"),
-    ("The World's Strangest Buildings", "List of unusual buildings and structures"),
+    ("A City Built Without Any Plan", "Kowloon Walled City"),
     ("Natural Phenomena Scientists Still Study", "Unexplained phenomena"),
     ("Nature's Most Extraordinary Records", "Extreme points of Earth"),
     ("The Animal That Can Regrow Its Body", "Axolotl"),

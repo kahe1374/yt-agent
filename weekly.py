@@ -39,7 +39,7 @@ TOPICS = [
     ("underwater", "Can Humans Breathe Underwater?", "Underwater diving", r"$^"),
     ("regeneration", "The Human Body's Regeneration Powers", "Regeneration (biology)", r"$^"),
     ("metalrain", "The Planet Where It Rains Metal", "WASP-76b", r"$^"),
-    ("buildings", "The World's Most Unusual Buildings", "List of unusual buildings and structures", r"$^"),
+    ("buildings", "The Walled City That Grew Without a Plan", "Kowloon Walled City", r"$^"),
     ("mysteries", "Natural Phenomena We Still Study", "Unexplained phenomena", r"$^"),
     ("records", "Nature's Most Extreme Places", "Extreme points of Earth", r"$^"),
     ("axolotl", "The Animal That Can Regrow Its Body", "Axolotl", r"$^"),
