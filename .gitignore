@@ -17,8 +17,6 @@ output_weekly/
 *.mp3
 *.mp4
 *.wav
-*.jpg
-*.png
 
 # Downloaded fonts are fetched by the workflow
 fonts/*.ttf
