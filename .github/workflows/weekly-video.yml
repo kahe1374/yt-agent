@@ -27,11 +27,13 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
+      - name: Validate Python syntax
+        run: python -m compileall -q .
+
       - name: Write script, narration and render
         id: make
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           OUT_DIR: output_weekly
           CHANNEL_NAME: Oddyssey
         run: python weekly.py
