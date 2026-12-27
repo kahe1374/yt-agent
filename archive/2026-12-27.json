@@ -1,0 +1,61 @@
+{
+  "title": "Earth's Most Extreme Records and Superlatives",
+  "description": "Earth hides many Earth-wide extremes, from northernmost land to the longest grid lines. See how records stretch across latitudes, longitudes, and straight lines. Source: Nature's Most Extraordinary Records.",
+  "keywords": [
+    "Earth",
+    "records",
+    "extremes",
+    "superlatives"
+  ],
+  "tags": [
+    "Earth",
+    "records",
+    "extremes",
+    "latitude",
+    "longitude",
+    "superlatives",
+    "Oddyssey"
+  ],
+  "narration": "What is Earth's extreme edge? Earth has many superlative records. The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland. The height of Mount Everest is 8,848.86 meters above sea level. The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf. The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland. The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf. The longest continuous east-west distance on land is 10,726 kilometers from the west coast of France to the east coast of Russia. Please subscribe to Oddyssey for more strange discoveries.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Earth's Extremeest Edge",
+      "accent": "Extremeest",
+      "voice": "What is Earth's extreme edge? Earth has many superlative records."
+    },
+    {
+      "type": "statement",
+      "headline": "The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland.",
+      "accent": "Kaffeklubben",
+      "voice": "The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland."
+    },
+    {
+      "type": "stat",
+      "value": "8,848.86 m",
+      "label": "height of Mount Everest above sea level",
+      "voice": "The height of Mount Everest is 8,848.86 meters above sea level."
+    },
+    {
+      "type": "statement",
+      "headline": "The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf.",
+      "accent": "Bay",
+      "voice": "The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf."
+    },
+    {
+      "type": "cards",
+      "heading": "Earth Extreme Records",
+      "items": [
+        "The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland.",
+        "The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf.",
+        "The longest continuous east-west distance on land is 10,726 kilometers from the west coast of France to the east coast of Russia."
+      ],
+      "voice": "The northernmost point of land is the northern tip of Kaffeklubben Island north of Greenland. The southernmost point of open ocean is in the Bay of Whales at the edge of the Ross Ice Shelf. The longest continuous east-west distance on land is 10,726 kilometers from the west coast of France to the east coast of Russia."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Please subscribe to Oddyssey for more strange discoveries."
+    }
+  ]
+}
