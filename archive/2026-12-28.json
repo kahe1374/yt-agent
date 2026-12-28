@@ -1,0 +1,60 @@
+{
+  "title": "The Axolotl That Can Regrow Body Parts",
+  "description": "The axolotl can regrow limbs, gills, and parts of its eyes and brain. It also stays aquatic as an adult and is critically endangered. Source: provided excerpt.",
+  "keywords": [
+    "axolotl",
+    "regeneration",
+    "neoteny",
+    "critically endangered"
+  ],
+  "tags": [
+    "axolotl",
+    "regeneration",
+    "neoteny",
+    "critically endangered",
+    "salamander",
+    "science"
+  ],
+  "narration": "This salamander can regrow its limbs. Axolotls can regenerate limbs, gills, and parts of their eyes and brains. They keep external gills as adults and remain fully aquatic. Wild axolotls are critically endangered and have a population of around 50 to 1,000 adult individuals. Axolotls are neotenic salamanders that mature without metamorphosis and remain fully aquatic with external gills. They can regenerate limbs, gills, and parts of their eyes and brains, and entire lost appendages can regrow over weeks to months. Wild axolotls are driven to near extinction by invasive species, and their population is around 50 to 1,000 adult individuals. Follow Oddyssey for more strange discoveries.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "This salamander can regrow its limbs",
+      "accent": "regrow",
+      "voice": "This salamander can regrow its limbs."
+    },
+    {
+      "type": "cards",
+      "heading": "Axolotl Regeneration Wonders",
+      "items": [
+        "Axolotls can regenerate limbs, gills, and parts of their eyes and brains.",
+        "They keep external gills as adults and remain fully aquatic.",
+        "Wild axolotls are critically endangered and have a population of around 50 to 1,000 adult individuals."
+      ],
+      "voice": "Axolotls can regenerate limbs, gills, and parts of their eyes and brains. They keep external gills as adults and remain fully aquatic. Wild axolotls are critically endangered and have a population of around 50 to 1,000 adult individuals."
+    },
+    {
+      "type": "statement",
+      "headline": "Axolotls are neotenic salamanders that mature without metamorphosis and remain fully aquatic with external gills.",
+      "accent": "neotenic",
+      "voice": "Axolotls are neotenic salamanders that mature without metamorphosis and remain fully aquatic with external gills."
+    },
+    {
+      "type": "statement",
+      "headline": "They can regenerate limbs, gills, and parts of their eyes and brains, and entire lost appendages can regrow over weeks to months.",
+      "accent": "regenerate",
+      "voice": "They can regenerate limbs, gills, and parts of their eyes and brains, and entire lost appendages can regrow over weeks to months."
+    },
+    {
+      "type": "statement",
+      "headline": "Wild axolotls are driven to near extinction by invasive species, and their population is around 50 to 1,000 adult individuals.",
+      "accent": "extinction",
+      "voice": "Wild axolotls are driven to near extinction by invasive species, and their population is around 50 to 1,000 adult individuals."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more strange discoveries",
+      "voice": "Follow Oddyssey for more strange discoveries."
+    }
+  ]
+}
