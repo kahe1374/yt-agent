@@ -1,0 +1,53 @@
+{
+  "title": "Earth Spins at Over 1,600 Kilometers per Hour",
+  "description": "Earth spins at over sixteen hundred kilometers per hour at the equator. The speed falls to zero at the poles, and a Paris pendulum proved the planet turns. Source: Wikipedia article on Earth's rotation",
+  "keywords": [
+    "Earth",
+    "rotation",
+    "spin",
+    "Ptolemy",
+    "Foucault"
+  ],
+  "tags": [
+    "earth rotation",
+    "oddyssey",
+    "science",
+    "space",
+    "planet",
+    "foucault pendulum",
+    "nature",
+    "curiosity"
+  ],
+  "narration": "Earth spins at over sixteen hundred kilometers per hour. The speed falls to zero at the poles. Ptolemy thought Earth would be devastated by gales if it rotated. He placed a sphere of fixed stars around a still Earth. His view dominated for centuries. A Foucault pendulum in Paris showed the planet turning beneath it. The shift was about eleven degrees clockwise per hour. Pendulums now swing in museums worldwide. Earth completes one turn in about twenty four hours with respect to the Sun. A day was shorter in the past due to the Moon. Scientists reported faster rotation in twenty twenty. Subscribe to Oddyssey for more strange discoveries.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Earth Spins Faster Than You Think",
+      "accent": "Faster",
+      "voice": "Earth spins at over sixteen hundred kilometers per hour. The speed falls to zero at the poles."
+    },
+    {
+      "type": "statement",
+      "headline": "Ancient scholars feared deadly gales.",
+      "accent": "gales",
+      "voice": "Ptolemy thought Earth would be devastated by gales if it rotated. He placed a sphere of fixed stars around a still Earth. His view dominated for centuries."
+    },
+    {
+      "type": "statement",
+      "headline": "The Pendulum Showed Earth Turning",
+      "accent": "Turning",
+      "voice": "A Foucault pendulum in Paris showed the planet turning beneath it. The shift was about eleven degrees clockwise per hour. Pendulums now swing in museums worldwide."
+    },
+    {
+      "type": "statement",
+      "headline": "Earth Keeps Turning Every Day",
+      "accent": "Turning",
+      "voice": "Earth completes one turn in about twenty four hours with respect to the Sun. A day was shorter in the past due to the Moon. Scientists reported faster rotation in twenty twenty."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Subscribe to Oddyssey for more strange discoveries."
+    }
+  ]
+}
