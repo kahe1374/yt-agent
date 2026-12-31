@@ -1,0 +1,60 @@
+{
+  "title": "Why Do Deep Sea Fish Glow in Total Darkness?",
+  "description": "The deep ocean is dark and hostile. Strange fish glow and survive crushing pressure. Source: provided source excerpt.",
+  "keywords": [
+    "deep ocean",
+    "bioluminescence",
+    "deep sea fish",
+    "marine snow"
+  ],
+  "tags": [
+    "deep sea",
+    "bioluminescence",
+    "marine snow",
+    "deep sea fish",
+    "ocean zones",
+    "adaptation"
+  ],
+  "narration": "Why do deep sea fish glow? The lanternfish is the most common deep sea fish, and many deep sea fish are bioluminescent. Many deep sea fish are blind and rely on other senses. Some have eyes 100 times more sensitive to light than human eyes. More than 50 percent can produce bioluminescence. Bioluminescent organisms produce light through luciferin and need oxygen. They use light to find food, attract prey, claim territory, communicate, and distract predators. Only about 2 percent of known marine species inhabit the pelagic environment. The bathypelagic and abyssopelagic zones are aphotic, meaning no light penetrates. Please subscribe to Oddyssey for more strange discoveries.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Why do deep sea fish glow?",
+      "accent": "glow",
+      "voice": "Why do deep sea fish glow?"
+    },
+    {
+      "type": "statement",
+      "headline": "The lanternfish is the most common deep sea fish, and many deep sea fish are bioluminescent.",
+      "accent": "lanternfish",
+      "voice": "The lanternfish is the most common deep sea fish, and many deep sea fish are bioluminescent."
+    },
+    {
+      "type": "cards",
+      "heading": "Deep sea adaptations",
+      "items": [
+        "Many deep sea fish are blind and rely on other senses.",
+        "Some have eyes 100 times more sensitive to light than human eyes.",
+        "More than 50 percent can produce bioluminescence."
+      ],
+      "voice": "Many deep sea fish are blind and rely on other senses. Some have eyes 100 times more sensitive to light than human eyes. More than 50 percent can produce bioluminescence. Bioluminescent organisms produce light through luciferin and need oxygen. They use light to find food, attract prey, claim territory, communicate, and distract predators."
+    },
+    {
+      "type": "stat",
+      "value": "2%",
+      "label": "percent of known marine species inhabit pelagic environment",
+      "voice": "Only about 2 percent of known marine species inhabit the pelagic environment."
+    },
+    {
+      "type": "statement",
+      "headline": "The bathypelagic and abyssopelagic zones are aphotic, meaning no light penetrates.",
+      "accent": "aphotic",
+      "voice": "The bathypelagic and abyssopelagic zones are aphotic, meaning no light penetrates."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Please subscribe to Oddyssey for more strange discoveries."
+    }
+  ]
+}
