@@ -1,64 +1,54 @@
 {
-  "title": "Can we really breathe underwater?",
-  "description": "Humans can't extract oxygen from water, so we need gear to dive safely. Depth limits and pressure effects shape how deep we can go. Source: scientific research.",
+  "title": "Can Humans Breathe Underwater Without Gear?",
+  "description": "The human body faces extreme challenges beneath waves. Research on diving physiology reveals surprising limits based on diving science studies.",
   "keywords": [
+    "humans",
+    "water",
     "breathing",
-    "underwater",
-    "diving",
-    "physiology",
-    "limits"
+    "pressure",
+    "diving"
   ],
   "tags": [
-    "human physiology",
-    "diving safety",
-    "underwater limits",
-    "breath-hold",
-    "decompression",
-    "cold water",
+    "diving",
+    "physiology",
+    "freediving",
+    "scuba",
+    "atmospheric suits",
     "barotrauma",
-    "deep sea"
+    "oxygen",
+    "depth"
   ],
-  "narration": "Can we really breathe underwater and survive the pressure? Recreational scuba limits you to forty metres, commercial saturation allows five hundred thirty metres, and atmospheric suits reach six hundred ten metres, all based on safety standards and human physiology, and they vary with training and gas mix. Our bodies cannot extract oxygen from water, so we need special equipment to stay alive. When you descend, pressure pushes blood into the chest, increasing heart workload and breathing effort dramatically. Holding your breath too long can cause blackout and drowning if it happens underwater quickly. Subscribe to Oddyssey for more amazing oddities and see the next wonder.",
+  "narration": "What happens when you hold breath underwater for science safely? Humans are not physiologically and anatomically well-adapted to the environmental conditions of diving experiencing high pressure and physiological effects without technological aid for average humans and limitations seriously Recreational scuba diving is restricted to maximum depths of about 40 metres due to pressure and to prevent lung over expansion and barotrauma for typical divers roughly 130 feet for health Breathing gas at ambient pressure may produce nitrogen narcosis and high pressure nervous syndrome among divers globally a serious condition requiring attention Subscribe now for more strange science discoveries today.",
   "scenes": [
     {
       "type": "hook",
-      "headline": "Can we really breathe underwater?",
-      "accent": "breathe",
-      "voice": "Can we really breathe underwater and survive the pressure?"
-    },
-    {
-      "type": "cards",
-      "heading": "Depth limits",
-      "accent": "Depth",
-      "items": [
-        "40 metres max for recreational scuba",
-        "530 metres for commercial saturation",
-        "610 metres with atmospheric suits"
-      ],
-      "voice": "Recreational scuba limits you to forty metres, commercial saturation allows five hundred thirty metres, and atmospheric suits reach six hundred ten metres, all based on safety standards and human physiology, and they vary with training and gas mix."
+      "headline": "Hold breath underwater",
+      "accent": "breath",
+      "voice": "What happens when you hold breath underwater for science safely?"
     },
     {
       "type": "statement",
-      "headline": "Humans cannot breathe water.",
-      "accent": "cannot",
-      "voice": "Our bodies cannot extract oxygen from water, so we need special equipment to stay alive."
+      "headline": "Humans lack natural diving adaptations",
+      "accent": "natural",
+      "voice": "Humans are not physiologically and anatomically well-adapted to the environmental conditions of diving experiencing high pressure and physiological effects without technological aid for average humans and limitations seriously"
     },
     {
       "type": "statement",
-      "headline": "High pressure changes blood flow and heart workload.",
-      "accent": "pressure",
-      "voice": "When you descend, pressure pushes blood into the chest, increasing heart workload and breathing effort dramatically."
+      "headline": "Recreational scuba diving limits depth to about forty metres",
+      "accent": "forty",
+      "voice": "Recreational scuba diving is restricted to maximum depths of about 40 metres due to pressure and to prevent lung over expansion and barotrauma for typical divers roughly 130 feet for health"
     },
     {
       "type": "statement",
-      "headline": "Holding your breath too long can cause blackout.",
-      "accent": "long",
-      "voice": "Holding your breath too long can cause blackout and drowning if it happens underwater quickly."
+      "headline": "Nitrogen narcosis impairs divers at depth",
+      "accent": "narcosis",
+      "voice": "Breathing gas at ambient pressure may produce nitrogen narcosis and high pressure nervous syndrome among divers globally a serious condition requiring attention"
     },
     {
       "type": "cta",
       "headline": "Follow Oddyssey for more wonders",
-      "voice": "Subscribe to Oddyssey for more amazing oddities and see the next wonder."
+      "accent": "Oddyssey",
+      "voice": "Subscribe now for more strange science discoveries today."
     }
   ]
 }
