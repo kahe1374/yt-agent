@@ -1,54 +1,64 @@
 {
-  "title": "Can Humans Breathe Underwater Without Gear?",
-  "description": "The human body faces extreme challenges beneath waves. Research on diving physiology reveals surprising limits based on diving science studies.",
+  "title": "Can Humans Breathe Underwater Without Equipment?",
+  "description": "Humans need special gear to stay underwater, but our bodies have limits. Diving pushes our physiology to the edge. Source: Wikipedia.",
   "keywords": [
-    "humans",
-    "water",
-    "breathing",
-    "pressure",
-    "diving"
+    "human diving",
+    "underwater breathing",
+    "physiology",
+    "barotrauma",
+    "breath-hold"
   ],
   "tags": [
-    "diving",
-    "physiology",
-    "freediving",
-    "scuba",
-    "atmospheric suits",
+    "human biology",
+    "diving safety",
+    "underwater physiology",
+    "breath-hold",
     "barotrauma",
-    "oxygen",
-    "depth"
+    "deep sea",
+    "freediving",
+    "scuba"
   ],
-  "narration": "What happens when you hold breath underwater for science safely? Humans are not physiologically and anatomically well-adapted to the environmental conditions of diving experiencing high pressure and physiological effects without technological aid for average humans and limitations seriously Recreational scuba diving is restricted to maximum depths of about 40 metres due to pressure and to prevent lung over expansion and barotrauma for typical divers roughly 130 feet for health Breathing gas at ambient pressure may produce nitrogen narcosis and high pressure nervous syndrome among divers globally a serious condition requiring attention Subscribe now for more strange science discoveries today.",
+  "narration": "Can humans breathe underwater without any gear right now today? Humans are not built for underwater breathing because our bodies aren't adapted to high pressure and limited oxygen during dives. Recreational scuba diving tops out at 40 metres, the safe limit for leisure dives without special training for safety. The diving reflex lets humans stay underwater longer by conserving oxygen for vital organs and slowing the heart deeply. Scuba limits depth at 40 metres, saturation diving reaches 530 metres, and suits go to 610 metres, showing huge depth ranges and beyond. Subscribe to Oddyssey for more strange discoveries and keep exploring the unknown world together for everyone.",
   "scenes": [
     {
       "type": "hook",
-      "headline": "Hold breath underwater",
-      "accent": "breath",
-      "voice": "What happens when you hold breath underwater for science safely?"
+      "headline": "Can humans breathe underwater without equipment?",
+      "accent": "humans",
+      "voice": "Can humans breathe underwater without any gear right now today?"
     },
     {
       "type": "statement",
-      "headline": "Humans lack natural diving adaptations",
-      "accent": "natural",
-      "voice": "Humans are not physiologically and anatomically well-adapted to the environmental conditions of diving experiencing high pressure and physiological effects without technological aid for average humans and limitations seriously"
+      "headline": "Humans are not built for underwater breathing",
+      "accent": "built",
+      "voice": "Humans are not built for underwater breathing because our bodies aren't adapted to high pressure and limited oxygen during dives."
+    },
+    {
+      "type": "stat",
+      "value": "40 metres",
+      "label": "Maximum depth for recreational scuba diving",
+      "voice": "Recreational scuba diving tops out at 40 metres, the safe limit for leisure dives without special training for safety."
     },
     {
       "type": "statement",
-      "headline": "Recreational scuba diving limits depth to about forty metres",
-      "accent": "forty",
-      "voice": "Recreational scuba diving is restricted to maximum depths of about 40 metres due to pressure and to prevent lung over expansion and barotrauma for typical divers roughly 130 feet for health"
+      "headline": "The diving reflex lets humans stay underwater longer.",
+      "accent": "reflex",
+      "voice": "The diving reflex lets humans stay underwater longer by conserving oxygen for vital organs and slowing the heart deeply."
     },
     {
-      "type": "statement",
-      "headline": "Nitrogen narcosis impairs divers at depth",
-      "accent": "narcosis",
-      "voice": "Breathing gas at ambient pressure may produce nitrogen narcosis and high pressure nervous syndrome among divers globally a serious condition requiring attention"
+      "type": "cards",
+      "heading": "Depth limits for divers",
+      "items": [
+        "Recreational scuba diving limits depth to about 40 metres (130 ft).",
+        "Commercial saturation diving can reach 530 metres (1,740 ft).",
+        "Atmospheric diving suits enable dives to 610 metres (2,000 ft)."
+      ],
+      "voice": "Scuba limits depth at 40 metres, saturation diving reaches 530 metres, and suits go to 610 metres, showing huge depth ranges and beyond."
     },
     {
       "type": "cta",
       "headline": "Follow Oddyssey for more wonders",
-      "accent": "Oddyssey",
-      "voice": "Subscribe now for more strange science discoveries today."
+      "accent": "wonders",
+      "voice": "Subscribe to Oddyssey for more strange discoveries and keep exploring the unknown world together for everyone."
     }
   ]
 }
