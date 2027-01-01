@@ -30,7 +30,13 @@ PALETTES = [
     {"top": (4, 28, 36), "bot": (8, 84, 74), "a": (120, 255, 170), "b": (255, 214, 80)},
     {"top": (28, 8, 16), "bot": (100, 30, 14), "a": (255, 150, 60), "b": (255, 86, 86)},
     {"top": (8, 10, 32), "bot": (24, 48, 128), "a": (110, 170, 255), "b": (200, 130, 255)},
+    {"top": (5, 5, 5), "bot": (22, 24, 20), "a": (190, 255, 40), "b": (255, 255, 255)},
+    {"top": (60, 20, 70), "bot": (226, 108, 90), "a": (255, 230, 150), "b": (255, 120, 170)},
+    {"top": (10, 10, 20), "bot": (34, 26, 8), "a": (255, 200, 80), "b": (120, 200, 255)},
+    {"top": (2, 16, 48), "bot": (2, 70, 96), "a": (80, 255, 230), "b": (255, 80, 200)},
 ]
+BG_STYLES = 4
+TRANSITIONS = ["circle", "wipe", "slide", "split"]
 
 # first matching pattern wins; keywords come from the scene text and title
 KINDS = [
@@ -61,25 +67,55 @@ def pop(x):
 
 # ------------------------------------------------------------------ backdrop
 
-def base_bg(pi):
-    if pi not in _BG:
-        p = PALETTES[pi]
-        t = np.linspace(0, 1, H).reshape(H, 1, 1)
-        col = np.array(p["top"]) * (1 - t) + np.array(p["bot"]) * t
-        img = Image.fromarray(np.broadcast_to(col, (H, W, 3)).astype(np.uint8).copy())
+def _grad(p):
+    t = np.linspace(0, 1, H).reshape(H, 1, 1)
+    col = np.array(p["top"]) * (1 - t) + np.array(p["bot"]) * t
+    return Image.fromarray(np.broadcast_to(col, (H, W, 3)).astype(np.uint8).copy())
+
+
+def base_bg(pi, style=0):
+    key = (pi, style)
+    if key in _BG:
+        return _BG[key]
+    p = PALETTES[pi]
+    if style == 0:
+        img = _grad(p)
         for x, y, r, c, al in ((0.12 * W, 0.22 * H, 560, p["a"], 90), (0.92 * W, 0.78 * H, 640, p["b"], 80)):
             glow = Image.new("L", (W, H), 0)
             ImageDraw.Draw(glow).ellipse([x - r, y - r, x + r, y + r], fill=al)
             glow = glow.filter(ImageFilter.GaussianBlur(180))
             img = Image.composite(Image.new("RGB", (W, H), c), img, glow)
-        _BG[pi] = img
-    return _BG[pi]
+    elif style == 1:
+        # flat colour field with one big disc and a bottom band
+        img = Image.new("RGB", (W, H), p["top"])
+        d = ImageDraw.Draw(img)
+        d.ellipse([W * 0.35, -H * 0.05, W * 1.45, W * 1.15], fill=mix(p["top"], p["a"], 0.28))
+        d.rectangle([0, H * 0.78, W, H], fill=mix(p["bot"], p["b"], 0.25))
+    elif style == 2:
+        # diagonal bands
+        img = Image.new("RGB", (W, H), p["top"])
+        d = ImageDraw.Draw(img)
+        for k in range(-H, W + H, 110):
+            d.line([(k, 0), (k + H, H)], fill=mix(p["top"], p["bot"], 0.55), width=52)
+        d.line([(0, H * 0.5), (W, H * 0.5 - W)], fill=p["a"], width=10)
+    else:
+        # graph-paper grid over a gradient
+        img = _grad(p).convert("RGBA")
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        for x in range(0, W, 90):
+            d.line([(x, 0), (x, H)], fill=(*p["a"], 55), width=2)
+        for y in range(0, H, 90):
+            d.line([(0, y), (W, y)], fill=(*p["a"], 55), width=2)
+        img = Image.alpha_composite(img, ov).convert("RGB")
+    _BG[key] = img
+    return img
 
 
-def camera_bg(pi, prog, t):
+def camera_bg(pi, prog, t, style=0):
     z = 1.0 + 0.07 * V.clamp(prog)
     zw, zh = int(W * z), int(H * z)
-    im = base_bg(pi).resize((zw, zh), Image.BILINEAR)
+    im = base_bg(pi, style).resize((zw, zh), Image.BILINEAR)
     ox, oy = (zw - W) // 2, (zh - H) // 2
     return im.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
 
@@ -377,10 +413,12 @@ def end_card(d, lt, a, b):
 def render(s, lt, dur, t):
     pi = s["_pi"]
     a, b = PALETTES[pi]["a"], PALETTES[pi]["b"]
-    im = camera_bg(pi, lt / dur if dur else 0.0, t)
+    style = s.get("_bg", 0)
+    im = camera_bg(pi, lt / dur if dur else 0.0, t, style)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
-    stars(d, s["_seed"], t)
+    if style == 0:
+        stars(d, s["_seed"], t)
     typ = s["type"]
     if typ == "end":
         end_card(d, lt, a, b)
@@ -395,10 +433,19 @@ def render(s, lt, dur, t):
     return Image.alpha_composite(im, ov)
 
 
-def reveal(cur, nxt, p):
+def reveal(cur, nxt, p, mode="circle"):
     m = Image.new("L", (W, H), 0)
-    r = p * math.hypot(W / 2, H / 2)
-    ImageDraw.Draw(m).ellipse([W / 2 - r, H / 2 - r, W / 2 + r, H / 2 + r], fill=255)
+    dm = ImageDraw.Draw(m)
+    if mode == "wipe":
+        dm.rectangle([0, 0, W * p, H], fill=255)
+    elif mode == "slide":
+        dm.rectangle([0, 0, W, H * p], fill=255)
+    elif mode == "split":
+        dm.rectangle([0, 0, W * p / 2, H], fill=255)
+        dm.rectangle([W - W * p / 2, 0, W, H], fill=255)
+    else:
+        r = p * math.hypot(W / 2, H / 2)
+        dm.ellipse([W / 2 - r, H / 2 - r, W / 2 + r, H / 2 + r], fill=255)
     return Image.composite(nxt, cur, m)
 
 
@@ -431,6 +478,10 @@ def main():
         if i and s["_kind"] == scenes[i - 1]["_kind"] and s["_kind"] != "pulse":
             s["_kind"] = "pulse"
         s["_seed"] = rng.randint(0, 9999)
+        s["_bg"] = rng.randrange(BG_STYLES)
+        if i and s["_bg"] == scenes[i - 1]["_bg"]:
+            s["_bg"] = (s["_bg"] + 1) % BG_STYLES
+        s["_tr"] = TRANSITIONS[i % len(TRANSITIONS)]
 
     tokens_per = [s["voice"].split() for s in scenes]
     tokens = [t for ts in tokens_per for t in ts]
@@ -444,7 +495,7 @@ def main():
     for i, s in enumerate(scenes):
         s["_t0"], s["_t1"] = bounds[i], bounds[i + 1]
     segs = scenes + [{"type": "end", "_pi": scenes[-1]["_pi"], "_seed": 1, "_t0": total, "_t1": full,
-                      "_kind": "pulse"}]
+                      "_kind": "pulse", "_bg": 0, "_tr": "circle"}]
 
     raw = V.make_chunks(words, V.capfont(60), max_w=900, max_words=3)
     chunks = []
@@ -467,7 +518,7 @@ def main():
         if i + 1 < len(segs) and s["_t1"] - t < TRN:
             p = V.e_out(1 - (s["_t1"] - t) / TRN)
             n = segs[i + 1]
-            cur = reveal(cur, render(n, 0.0, n["_t1"] - n["_t0"], t), p)
+            cur = reveal(cur, render(n, 0.0, n["_t1"] - n["_t0"], t), p, n.get("_tr", "circle"))
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(ov)
         chrome(d, t, full, s["_acc"] if "_acc" in s else PALETTES[s["_pi"]]["a"])
