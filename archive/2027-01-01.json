@@ -1,0 +1,64 @@
+{
+  "title": "Can we really breathe underwater?",
+  "description": "Humans can't extract oxygen from water, so we need gear to dive safely. Depth limits and pressure effects shape how deep we can go. Source: scientific research.",
+  "keywords": [
+    "breathing",
+    "underwater",
+    "diving",
+    "physiology",
+    "limits"
+  ],
+  "tags": [
+    "human physiology",
+    "diving safety",
+    "underwater limits",
+    "breath-hold",
+    "decompression",
+    "cold water",
+    "barotrauma",
+    "deep sea"
+  ],
+  "narration": "Can we really breathe underwater and survive the pressure? Recreational scuba limits you to forty metres, commercial saturation allows five hundred thirty metres, and atmospheric suits reach six hundred ten metres, all based on safety standards and human physiology, and they vary with training and gas mix. Our bodies cannot extract oxygen from water, so we need special equipment to stay alive. When you descend, pressure pushes blood into the chest, increasing heart workload and breathing effort dramatically. Holding your breath too long can cause blackout and drowning if it happens underwater quickly. Subscribe to Oddyssey for more amazing oddities and see the next wonder.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Can we really breathe underwater?",
+      "accent": "breathe",
+      "voice": "Can we really breathe underwater and survive the pressure?"
+    },
+    {
+      "type": "cards",
+      "heading": "Depth limits",
+      "accent": "Depth",
+      "items": [
+        "40 metres max for recreational scuba",
+        "530 metres for commercial saturation",
+        "610 metres with atmospheric suits"
+      ],
+      "voice": "Recreational scuba limits you to forty metres, commercial saturation allows five hundred thirty metres, and atmospheric suits reach six hundred ten metres, all based on safety standards and human physiology, and they vary with training and gas mix."
+    },
+    {
+      "type": "statement",
+      "headline": "Humans cannot breathe water.",
+      "accent": "cannot",
+      "voice": "Our bodies cannot extract oxygen from water, so we need special equipment to stay alive."
+    },
+    {
+      "type": "statement",
+      "headline": "High pressure changes blood flow and heart workload.",
+      "accent": "pressure",
+      "voice": "When you descend, pressure pushes blood into the chest, increasing heart workload and breathing effort dramatically."
+    },
+    {
+      "type": "statement",
+      "headline": "Holding your breath too long can cause blackout.",
+      "accent": "long",
+      "voice": "Holding your breath too long can cause blackout and drowning if it happens underwater quickly."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Subscribe to Oddyssey for more amazing oddities and see the next wonder."
+    }
+  ]
+}
