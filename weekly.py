@@ -571,7 +571,8 @@ def remember_topic(tid):
 
 def main():
     rows = load_archive()
-    news_titles = [d["title"] for _, d in rows][-6:]
+    # The channel is wonders only: daily archive titles are not news, so they are not fed into the plan.
+    news_titles = []
     print("daily stories archived this week:", len(rows))
     for tid, name, page, score in rank_topics(rows)[:6]:
         try:
