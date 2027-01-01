@@ -35,8 +35,12 @@ PALETTES = [
 # first matching pattern wins; keywords come from the scene text and title
 KINDS = [
     ("planet", r"planet|space|star|moon|orbit|galax|\bsun\b|earth|rotat|sky|universe"),
-    ("waves", r"ocean|\bsea\b|water|wave|deep|underwater|breath|fish|whale|tide"),
-    ("helix", r"body|cell|heart|regenera|muscle|blood|brain|human|organ|bone|\bdna\b"),
+    ("heart", r"heart|beat|pulse|circulat|blood flow"),
+    ("lungs", r"lung|breath|oxygen|\bair\b|inhal|exhal|suffoc"),
+    ("gauge", r"pressure|depth|metre|meter|dive|diving|scuba|descend|atmosphere|limit"),
+    ("cells", r"cell|regenera|tissue|microscop|divid"),
+    ("waves", r"ocean|\bsea\b|water|wave|deep|underwater|fish|whale|tide"),
+    ("helix", r"body|muscle|brain|human|organ|bone|\bdna\b|gene"),
     ("bolt", r"rain|metal|storm|lightning|electr|volcan|fire|heat"),
     ("building", r"building|city|tower|structure|architect|wall|bridge|village"),
 ]
@@ -173,8 +177,67 @@ def hero_building(d, cx, cy, R, t, a, b):
                 d.rectangle([x + bw * 0.3, y0, x + bw * 0.7, y0 + 10], fill=C(b, 0.35 + 0.65 * blink))
 
 
+def hero_heart(d, cx, cy, R, t, a, b):
+    ph = (t * 1.2) % 1.0
+    s = 1 + 0.12 * math.sin(math.pi * min(ph * 2, 1)) * math.exp(-2 * ph) + 0.04 * math.exp(-60 * (ph - 0.35) ** 2)
+    k = R / 17 * s
+    pts = []
+    for i in range(240):
+        q = 2 * math.pi * i / 240
+        x = 16 * math.sin(q) ** 3
+        y = -(13 * math.cos(q) - 5 * math.cos(2 * q) - 2 * math.cos(3 * q) - math.cos(4 * q))
+        pts.append((cx + x * k, cy + y * k))
+    glow = [(cx + (x - cx) * 1.12, cy + (y - cy) * 1.12) for x, y in pts]
+    d.polygon(glow, fill=C(b, 0.18))
+    d.polygon(pts, fill=C(b, 0.95))
+    hl = [(cx + (x - cx) * 0.5 - R * 0.18, cy + (y - cy) * 0.5 - R * 0.12) for x, y in pts]
+    d.polygon(hl, fill=C(WHITE, 0.25))
+
+
+def hero_lungs(d, cx, cy, R, t, a, b):
+    s = 1 + 0.08 * math.sin(t * 2 * math.pi / 4)
+    d.line([(cx, cy - R * 1.05), (cx, cy - R * 0.2)], fill=C(WHITE, 0.6), width=16)
+    for dx in (-1, 1):
+        d.line([(cx, cy - R * 0.2), (cx + dx * R * 0.35, cy + R * 0.05)], fill=C(WHITE, 0.6), width=10)
+    for dx in (-1, 1):
+        lx = cx + dx * R * 0.45
+        rx, ry = R * 0.38 * s, R * 0.72 * s
+        d.ellipse([lx - rx, cy - ry + R * 0.1, lx + rx, cy + ry + R * 0.1], fill=C(mix(a, b, 0.3), 0.9))
+        for k in range(4):
+            ang = math.radians(-60 + k * 40 + dx * 10)
+            ex = lx + rx * 0.7 * math.cos(ang) * dx
+            ey = cy + R * 0.1 + ry * 0.7 * math.sin(ang)
+            d.line([(lx, cy + R * 0.1), (ex, ey)], fill=C(WHITE, 0.35), width=4)
+
+
+def hero_gauge(d, cx, cy, R, t, a, b):
+    box = [cx - R, cy - R, cx + R, cy + R]
+    d.arc(box, 150, 390, fill=C(WHITE, 0.2), width=26)
+    v = (math.sin(t * 0.9) + 1) / 2
+    end = 150 + 240 * v
+    d.arc(box, 150, end, fill=C(b, 0.95), width=26)
+    ang = math.radians(end)
+    r = R * 0.78
+    d.line([(cx, cy), (cx + r * math.cos(ang), cy + r * math.sin(ang))], fill=C(WHITE, 0.95), width=10)
+    h = R * 0.14
+    d.ellipse([cx - h, cy - h, cx + h, cy + h], fill=C(a, 0.95))
+
+
+def hero_cells(d, cx, cy, R, t, a, b):
+    rnd = random.Random(21)
+    spots = [(-0.5, -0.35), (0.35, -0.45), (-0.1, 0.05), (0.55, 0.2), (-0.55, 0.45), (0.1, 0.55)]
+    for i, (sx, sy) in enumerate(spots):
+        wob = math.sin(t * 1.3 + i * 1.7) * R * 0.04
+        x, y = cx + sx * R * 1.2 + wob, cy + sy * R * 1.2 + wob
+        r = R * (0.26 + 0.03 * rnd.random())
+        d.ellipse([x - r, y - r, x + r, y + r], fill=C(a, 0.45), outline=C(WHITE, 0.7), width=4)
+        nr = r * 0.35
+        d.ellipse([x - nr, y - nr, x + nr, y + nr], fill=C(b, 0.95))
+
+
 HEROES = {"planet": hero_planet, "waves": hero_waves, "helix": hero_helix,
-          "bolt": hero_bolt, "building": hero_building, "pulse": hero_pulse}
+          "bolt": hero_bolt, "building": hero_building, "pulse": hero_pulse,
+          "heart": hero_heart, "lungs": hero_lungs, "gauge": hero_gauge, "cells": hero_cells}
 
 
 def pick_kind(text):
@@ -362,7 +425,11 @@ def main():
         if i and s["_pi"] == scenes[i - 1]["_pi"]:
             s["_pi"] = (s["_pi"] + 1) % len(PALETTES)
         s["_acc"], s["_acc2"] = PALETTES[s["_pi"]]["a"], PALETTES[s["_pi"]]["b"]
-        s["_kind"] = pick_kind(" ".join([s.get("voice", ""), s.get("headline", ""), s.get("label", ""), title]))
+        s["_kind"] = pick_kind(" ".join([s.get("voice", ""), s.get("headline", ""), s.get("label", "")]))
+        if s["_kind"] == "pulse":
+            s["_kind"] = pick_kind(title)
+        if i and s["_kind"] == scenes[i - 1]["_kind"] and s["_kind"] != "pulse":
+            s["_kind"] = "pulse"
         s["_seed"] = rng.randint(0, 9999)
 
     tokens_per = [s["voice"].split() for s in scenes]
