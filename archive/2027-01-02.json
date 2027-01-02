@@ -1,0 +1,62 @@
+{
+  "title": "Your Body's Hidden Power to Regrow Tissue",
+  "description": "Some animals regrow entire limbs, while humans can regenerate fingertips and restore liver volume. Mammals renew cells during normal aging but have limited power to repair major injuries. Source: Regeneration in biology",
+  "keywords": [
+    "regeneration",
+    "human body",
+    "salamander",
+    "liver",
+    "fingertip"
+  ],
+  "tags": [
+    "regeneration",
+    "human body",
+    "salamander",
+    "liver regrowth",
+    "fingertip",
+    "biology",
+    "oddyssey",
+    "science"
+  ],
+  "narration": "Your body holds a secret repair power. It can regrow damaged tissue in surprising ways. Every species can do this, from bacteria to humans. Mammals renew cells during normal aging, but major regrowth is rare. Still, some human parts can regenerate after serious injury. Our abilities are limited compared to other animals. Salamanders regrow entire limbs again and again. Humans can regrow fingertips after injury. The liver can restore its lost volume through cell division. Zebrafish fins switch on four specific genes to rebuild missing tissue. These same genes help guide development in the embryo. Regeneration fixes an existing body. Reproduction creates an entirely new organism from scratch. The two processes serve completely different purposes in nature. Subscribe to Oddyssey today for more strange discoveries about nature and science.",
+  "scenes": [
+    {
+      "type": "hook",
+      "headline": "Your Body Can Regrow",
+      "accent": "Regrow",
+      "voice": "Your body holds a secret repair power. It can regrow damaged tissue in surprising ways. Every species can do this, from bacteria to humans."
+    },
+    {
+      "type": "statement",
+      "headline": "Human Regeneration Is Limited",
+      "accent": "Limited",
+      "voice": "Mammals renew cells during normal aging, but major regrowth is rare. Still, some human parts can regenerate after serious injury. Our abilities are limited compared to other animals."
+    },
+    {
+      "type": "cards",
+      "heading": "Regeneration Examples",
+      "items": [
+        "Salamanders regrow entire limbs repeatedly.",
+        "Human fingertips can regenerate after injury.",
+        "The liver restores lost volume through cell division."
+      ],
+      "voice": "Salamanders regrow entire limbs again and again. Humans can regrow fingertips after injury. The liver can restore its lost volume through cell division."
+    },
+    {
+      "type": "statement",
+      "headline": "msx genes in zebrafish fins",
+      "voice": "Zebrafish fins switch on four specific genes to rebuild missing tissue. These same genes help guide development in the embryo."
+    },
+    {
+      "type": "statement",
+      "headline": "Regeneration Is Not Reproduction",
+      "accent": "Reproduction",
+      "voice": "Regeneration fixes an existing body. Reproduction creates an entirely new organism from scratch. The two processes serve completely different purposes in nature."
+    },
+    {
+      "type": "cta",
+      "headline": "Follow Oddyssey for more wonders",
+      "voice": "Subscribe to Oddyssey today for more strange discoveries about nature and science."
+    }
+  ]
+}
